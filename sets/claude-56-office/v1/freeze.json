@@ -1,0 +1,19 @@
+{
+  "set": "claude-56-office",
+  "version": 1,
+  "sha256": "e615ad1d2706aaafaeac63f61927e8293ccf8eeda985f83522a0617f959bdeeb",
+  "taskHashes": {
+    "c56-payroll-week": "6203a5c0a83350a6d7ce30e1f57daf213b20f841652913b087a7f14c6a5bd6b4",
+    "c56-bank-reconciliation": "aaa99c362b0a26014ad5d4cd2a21dc632fac289878fbb8b907581939af2644dd",
+    "c56-meeting-time-zones": "e208351a0adb23875a653f9ef681ecdad13ea988b59161687e6ffd0c4820c99d",
+    "c56-leave-balance": "1d175f86cda49cdf158f39b7b6ae32a78754415a0405d973e17fb3698cc23f07",
+    "c56-shipping-quote": "1bc05e1c5e6608107b08f16d7f4faccf527ab84192fe2befa434c0acf3f6489a",
+    "c56-notice-deadlines": "28cf46a47bd237e327983c7e38e89ef141e6526b1fadbd726d30a96045cef2a8",
+    "c56-vat-invoice": "b041e8de558a94a37cb719aaf16914a156d41f94f59cee33cefe0aada9ede00e",
+    "c56h-fifo-stock": "fafce17243146ae58e8badecca518de676444a5156e3329d4c5cae764cbde8b4",
+    "c56h-sales-commission": "67225da6793ec461f7fd9310eeb0fcfaccbec1e54e39e73697ff33cd701f5d5c",
+    "c56h-room-bookings": "836198fbc56d6565763a6810105cc7df397bf12b1a97c7658b952eb7c93ee781"
+  },
+  "frozenAt": "2026-12-22T18:14:18.625Z",
+  "algorithm": "sha256(canonical-json)"
+}
