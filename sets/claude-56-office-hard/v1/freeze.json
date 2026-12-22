@@ -1,0 +1,19 @@
+{
+  "set": "claude-56-office-hard",
+  "version": 1,
+  "sha256": "09d83b4c4ac60a1fcf8589551b61111811d1c9f4c84c94eb1f04245beb2e44d3",
+  "taskHashes": {
+    "c56x-night-shift-pay": "dc331745f892f9488552248ea6ca3a8ffd73ed0d6a5e702fdaf055025917df1c",
+    "c56x-sla-business-hours": "0ed3b27a8da989b202ab128d26a89d9d0530dba49e2c7f1d182c80ec60a0b089",
+    "c56x-count-talk-orders": "17ca0d059d8b2d9b467aaad05043c99cab5893cd88b51bdcc595d67a46ba0b07",
+    "c56x-loan-balance": "1729f725614be970a602d3c5bedb04dab47260a5e2dd1e1812b798cc4f0bea8d",
+    "c56x-average-cost-stock": "3d6efad5e081722aae0e3df5528d172d999513ac7c851be4af14e0e976aea048",
+    "c56x-tax-allowance-taper": "f48c5ef5548a5524d3f4fb76e13758d7dd97e0d2fb5c160e680a7903c7a3d80c",
+    "c56x-league-tiebreak": "93021c9ff3882a4a8703cd2820a221cc6d5fb06af715ca083af9afa07c2cb130",
+    "c56xh-critical-path": "d0033a54a2d7c9f2808e337c33bbf93e84705194ff53c26b0a09ea660a89a8f0",
+    "c56xh-rota-count": "601b4b984a724bb612ad9ba0674238931c7626fe444a1ca4e2471c5d72f3d659",
+    "c56xh-expense-claim": "48edf08fe462632f8f186411f5b6baf462b0a8f03f829f2a89635815fda717bd"
+  },
+  "frozenAt": "2026-12-22T18:57:09.876Z",
+  "algorithm": "sha256(canonical-json)"
+}
