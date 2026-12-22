@@ -1,0 +1,408 @@
+{
+  "set": "claude-56-office-hard-v1",
+  "setSha256": "09d83b4c4ac60a1fcf8589551b61111811d1c9f4c84c94eb1f04245beb2e44d3",
+  "answersSha256": "1434faf3c88a6ee272629b21abec74349320457bc5d9cd4b795fa53773e89987",
+  "answers": [
+    {
+      "run": "anthropic/claude-opus-5-5|c56x-average-cost-stock|1",
+      "sha256": "30a6b6974f58006f98ea4fc8e292a57271807670f4a87b084398e05eaf10700c",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56x-average-cost-stock|2",
+      "sha256": "f7807826f7f48e171bb9117431ce15a120f65511114fee96d57dffea007497cd",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56x-count-talk-orders|1",
+      "sha256": "54b14742cd92a75a5b963593eb5e7c2597302c94b8e1bccc87a3644636eb3296",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56x-count-talk-orders|2",
+      "sha256": "1982ed08c0d800bd3695ba271ac9a4cd08acc72b7a89b5bc8d3d6523131849d9",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56x-league-tiebreak|1",
+      "sha256": "6e96bc35e7bae6a8ae2519b52a9e3f8a3e20d0cbe110a9ff187f2cbfea69df55",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56x-league-tiebreak|2",
+      "sha256": "357321b997fe4f2e5793dae27d92b2d4b52f340c996d6e16c0c053f1b0c76c38",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56x-loan-balance|1",
+      "sha256": "13771384f8e90e95f749801c15d494c960d55d3c34a9980965e2d613b7ee3dc3",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56x-loan-balance|2",
+      "sha256": "6f7a9158fa631ce319138fbf2a18b0bcc9ae50c55fe06dd2ed557b434908dffe",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56x-night-shift-pay|1",
+      "sha256": "de98438b25bc2eef11eecea93cf5f26fad4f756e28da0b1c7f8296ab175263b7",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56x-night-shift-pay|2",
+      "sha256": "c8fa1ddaf9664920ed577e5d6ec96aeae4430bd2ac83061e49d1f17d1cfd3d7f",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56x-sla-business-hours|1",
+      "sha256": "162786a80bb24823c029726df55b83ed21af9a29d86b1e3f3a56bce10389f30e",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56x-sla-business-hours|2",
+      "sha256": "2da549ebb4915a3e4b875bd050bcf5c2e3d9f8d3d77b338dac289956a08bc60c",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56x-tax-allowance-taper|1",
+      "sha256": "5dc39c748edcc7ceb3802415204be6367b491cda9522431d42e50640b27eaa00",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56x-tax-allowance-taper|2",
+      "sha256": "d611b415cdda9681d6ee99a06692fd553f9e9866a748df1fc9dc112dcd43dd41",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56xh-critical-path|1",
+      "sha256": "7dce2fdb432e23dace4029b15f9d46222e7acb999845043e78c871ac472991d8",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56xh-critical-path|2",
+      "sha256": "93b307c7e9e9e88051ebf6104b333a22800bf81f0ab9746ac183c4dae8aea7c6",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56xh-expense-claim|1",
+      "sha256": "21b64f21f6f289cf9ba4196cb80c1bcd182fa5393fc06f886c1f52741866aa5b",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56xh-expense-claim|2",
+      "sha256": "808e5b38b0ea58e7fb665c4d241826dc3589dd9d850364204edb2d8532fd3c64",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56xh-rota-count|1",
+      "sha256": "92adb329f9898ada680867d159b890305403790c6d22ec38206cb95ee12a66b8",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56xh-rota-count|2",
+      "sha256": "298f24cdb1451280db1f41ec703c869e5ba056930ded3f0bb6b1c16cc7e3711e",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56x-average-cost-stock|1",
+      "sha256": "78a2317bce8384935f67c0ccf3ede4b4b1601abcd6d3ccf15c4c8104c9b0c515",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56x-average-cost-stock|2",
+      "sha256": "fda9f61aa36574ea0a2ffd0ef2503bc073e581558aed97bebd40072be1d069f7",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56x-count-talk-orders|1",
+      "sha256": "4288788277af25d1e0b5c1eaa9a36b6a0bfdd7d76cb0c55ebb91f52f6f98baa0",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56x-count-talk-orders|2",
+      "sha256": "3b258305c76375ed0f9daa5a48a79c9790ffb0f237f8f710298b570668b0f06c",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56x-league-tiebreak|1",
+      "sha256": "f46ef489d7881c7271adcd216805e182cfee9a388cd7a41f96167242a1c07d3f",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56x-league-tiebreak|2",
+      "sha256": "e058b1c49073b8013f3cc753ec4b9e873cb2c9b9ed16254ba47282b714209c17",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56x-loan-balance|1",
+      "sha256": "ad66f32d1b9f9303067cf25149682d416a98e13426b6b3741d03e34745221192",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56x-loan-balance|2",
+      "sha256": "fd7f291075aeaa1071f205e48c6d6169ea27ab5ccc98ebb6b630bbfff34e23eb",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56x-night-shift-pay|1",
+      "sha256": "4543f456a27893580bc90bc943302e77cb144adf6b79507ee7914e8c145492e7",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56x-night-shift-pay|2",
+      "sha256": "4b181ef9e60f10c4552133c4b6966fcbbdbd1f9a1a65336c95ebcafad3c6e864",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56x-sla-business-hours|1",
+      "sha256": "812fa96cb0a85df507e3cc3a39c041faff2ac0d44bb9a4d6b6a6abcab70a85fe",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56x-sla-business-hours|2",
+      "sha256": "cba7dde6bbcb8d2a1b881465856eaea03a9a53f653e75af021d0f3a7bad8ea96",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56x-tax-allowance-taper|1",
+      "sha256": "3c7a2acd7affc20232a18c732831d6eac298d1019d147bc5f6553b7559c6465e",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56x-tax-allowance-taper|2",
+      "sha256": "8b84eb04c9a9a1c890abd4495b5455547a1e280239bdfa0eb697bfe869086e6b",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56xh-critical-path|1",
+      "sha256": "288400687135217137c2535d670ef31c94292fe745f4ac0735c820a93a2117f9",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56xh-critical-path|2",
+      "sha256": "04fcb9e54daae1160a26a5eb179e92c8e301fe44932ac7e7f5daed33da3c1f03",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56xh-expense-claim|1",
+      "sha256": "127b5a14ab4b8d4d319b6dca5bb8df801276fdac21503cbf0b20c27f1ba45774",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56xh-expense-claim|2",
+      "sha256": "8f607d947beb0ac4c995b851a712e178954568ab02cd93bb03b24f082db998d5",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56xh-rota-count|1",
+      "sha256": "b4d6d42aa1c28e6dab676d7fb7c357b0411954c51f71ca8384a9a003ce5347ba",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56xh-rota-count|2",
+      "sha256": "bf549d32fd3bd53f7c1377b0221ba31e1ae83302fdda0e1efb8cdcc5ed05a311",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56x-average-cost-stock|1",
+      "sha256": "a4824cda082ea97ce126ffbac004ec17ec29b622cf00fdfad4b6de4d14b5042a",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56x-average-cost-stock|2",
+      "sha256": "026930c869852e982b6ee58926399eba7c1980b1c1144e702a2a3cd20a1d45e8",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56x-count-talk-orders|1",
+      "sha256": "c26cc881a8fdee139e8e76f67dd10149ff96f8b07890e251558fcacf1707012f",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56x-count-talk-orders|2",
+      "sha256": "2049f3b9c80bcfe6d7059eec50dac5da700c12e25d57673363c59f4f9c50fb90",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56x-league-tiebreak|1",
+      "sha256": "99672c0c50a108db88d5ce31b0ba7ca6e63b546f43f80603a3d0d55f2a656483",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56x-league-tiebreak|2",
+      "sha256": "800d01f36e06da8609c5df414a073d5da860aafb1ad168c88b1164a35aca2048",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56x-loan-balance|1",
+      "sha256": "e879a06c4ffc432cbd4d6f0a9162df34df807a314e94333c811f59cf92b40a2f",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56x-loan-balance|2",
+      "sha256": "adf750195b9ff9bc8ade5fc24cbe8a49951210714df83baf82d29b012063e8c5",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56x-night-shift-pay|1",
+      "sha256": "b01472a1baf5aebb49abaf9ff01a773f710a2a8ffae24ddfcc3a8a49e47e3839",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56x-night-shift-pay|2",
+      "sha256": "acd65270220681a7e9ab07afc5ac77f85e1133ca77f4cbd3e1c6fa9716efebcf",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56x-sla-business-hours|1",
+      "sha256": "d42717993448f02b2c5f0bf56eeda64c698c0716d8f82e0047854797c993f9ca",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56x-sla-business-hours|2",
+      "sha256": "878f311a29a08dd3d9fb1a27ca471d0839b15f9bc9df6b1034d0954e4ed56f68",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56x-tax-allowance-taper|1",
+      "sha256": "014b2361e81d16cf5cad55e13027714fdb1a8dbc95952c96a5902f6acac6b596",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56x-tax-allowance-taper|2",
+      "sha256": "48cfee9d31260a54bcedf9c8edee22e9307eec49cd2c3857bda33a00541c5b97",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56xh-critical-path|1",
+      "sha256": "59a305a891941e99b36e7b2d8def7a8c51252a882ef2b4caf2a204ce1102877f",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56xh-critical-path|2",
+      "sha256": "0952649559373322ca5b78a0019ff7ba399b08cc238ad1ced2567050d09ee81e",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56xh-expense-claim|1",
+      "sha256": "0cc8b9a2f7ea1f06fe78a068b2bec06ab9761ced5405952f1ded1494300e1100",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56xh-expense-claim|2",
+      "sha256": "15d9622101f90a285f849b2f42b4abe2c5e5fcfe426ebe36ec49c85170748f81",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56xh-rota-count|1",
+      "sha256": "20e7ed63ac4efb83229e35017a0943580ff235f946129690bf31dc70b38dcae6",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56xh-rota-count|2",
+      "sha256": "0c3563189744753da0f9c6e27d0581db7a3850a299aade228a90e33a054bcdbf",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56x-average-cost-stock|1",
+      "sha256": "1f72e508f4bb2ff01b7385afba72b0a36b1bae9a0eb554979d79e979e996d859",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56x-average-cost-stock|2",
+      "sha256": "1dac6d4abcb205a0de16ceb29fb5cf42cd9901f61f5ba43fd76d70d3ec1841e3",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56x-count-talk-orders|1",
+      "sha256": "3fd2a2d5f98c554a2fa83130c0c8bbd3b37f3d8ba37cdfd64332f524b7da5fad",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56x-count-talk-orders|2",
+      "sha256": "2f0705fb114bbfd05de9f054912e5d49e24d08ecf572c76e482f5f5f528b4a52",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56x-league-tiebreak|1",
+      "sha256": "85c52bf74362aad20e8b31d07f13e7c509a47d377d40e20034b80f948b04fbd1",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56x-league-tiebreak|2",
+      "sha256": "7d298165fbbdff11d055d0bc0be68919c0edd4a9618b4d56406367dd882ab721",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56x-loan-balance|1",
+      "sha256": "8d7074dbcaf3d9e665cd6881875ee75d02369b8f3a86e9b1d39e0dac273fc317",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56x-loan-balance|2",
+      "sha256": "2c19edca7e398789239c591839f4eb761be60e5c7107a99619b335de9f5eb2fa",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56x-night-shift-pay|1",
+      "sha256": "cfa052af17b201c406e98e9e4bba294c957179898c94e0f121d3f22911f47e02",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56x-night-shift-pay|2",
+      "sha256": "784fd5ef575bffe67ef652d00043cc45bc96a3445df1271ea0e41801b7a7a2cc",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56x-sla-business-hours|1",
+      "sha256": "c7dcd90dd188dd4ef126e0a902ada00275e7a1f02e3a2d4152d4425825656ab4",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56x-sla-business-hours|2",
+      "sha256": "159608224ddbc9eb4c891a3e8fb90d194ceda071c6ea97d1f0cc289824188126",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56x-tax-allowance-taper|1",
+      "sha256": "3784a4035ad6ab3db4fd66c970b363c8aa20915565499a065f9505ad4189f235",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56x-tax-allowance-taper|2",
+      "sha256": "fee7da1b9c07b44e7b0345a67ec494441d582546a56602a0bb3f788c62f68d3c",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56xh-critical-path|1",
+      "sha256": "f193035686bcc58534fc35cf680fd582e609bb6d2f17deb04d8fac1b2fa87d41",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56xh-critical-path|2",
+      "sha256": "33f12733e9decc1422b05accc3d339435eef5e8ddb9ecf0a45ed099931faab3b",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56xh-expense-claim|1",
+      "sha256": "cf81663ea68417c7c9f9a46d73ac780ca8c790006a64c93d6baf230449e534e5",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56xh-expense-claim|2",
+      "sha256": "a99b6da5cc08347d4dc4b5651866630c9dcc53acfdceca057b81662b19d37761",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56xh-rota-count|1",
+      "sha256": "31b0d499d6d473ce61b7f3d6d3d810c5dbf6ad7cfe048fe4aad9bb6bfbd7af75",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56xh-rota-count|2",
+      "sha256": "2282d5ad497870ba0158d2de85c96f274bdb8e67271ecee684857a616690ee1a",
+      "returnedModelId": "claude-sonnet-5-6"
+    }
+  ],
+  "publishedAt": "2026-12-22T19:26:15.007Z"
+}
