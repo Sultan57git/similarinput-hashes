@@ -1,0 +1,19 @@
+{
+  "set": "claude-56-coding-hard",
+  "version": 2,
+  "sha256": "79087ecdc089bed15e4df09819fb3c4d15f702470ac2dc2299ab9477256be400",
+  "taskHashes": {
+    "c56k-cron-next": "51dabee139d968b359c9f0e81d098d4bc070ab3beaccfe3aed561e1c99e4e2bd",
+    "c56k-json-patch": "fc5feefcb4027199e5a26aaa2b6cb1d0a4085a57e4d7a394b9623fa6c39d0256",
+    "c56k-spreadsheet": "5c51b615890e75d41e437e5b8db4512bdb03b7f73dbe6c06804d0ba55a04dbf4",
+    "c56k-glob-match": "6cd6857d3227589673ad4bda9a1e42d869ae3d0a7be4833697dfa6ff067fb3ac",
+    "c56k-shell-split": "96d858c97fc542fd93e75d367537b8d238d0f02d42a3234b0b481e9b95cc4cda",
+    "c56k-invoice-decimal": "d41fb10788f66311dcc5e18938061a07a35b096e1ba87a136bf0b96abd75a21c",
+    "c56k-capital-gains": "49d26d51e36d8fbaf5b11d197551d3b329d4f30b73156303b568ff7702f6a4a3",
+    "c56k-justify": "4697295747b4903af7e689a3e2baab8cb633bf772bc62c79a907b408ed04e177",
+    "c56k-shortest-path": "f597430a6c1b4fbe9d0ea853f73f8596b0177caa95ece1f7308f5e72690f1076",
+    "c56k-token-bucket": "9515e501b26607d3a8300801dbbc55679e55dc416fcbe5b20d5d337719d58b0d"
+  },
+  "frozenAt": "2026-12-23T03:34:04.781Z",
+  "algorithm": "sha256(canonical-json)"
+}
