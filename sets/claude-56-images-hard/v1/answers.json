@@ -1,0 +1,408 @@
+{
+  "set": "claude-56-images-hard-v1",
+  "setSha256": "0841c890b8df175d849160be0d10148ffc3cecb9281f35cacacd8557f2adaeac",
+  "answersSha256": "06fe8aacf87c596021a7aae887c11666c8fd73c647f823316ae03cdf0ffab37d",
+  "answers": [
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-common-slot|1",
+      "sha256": "a7a3c3d72dbe3c05d715d81dbf3dd916e5fce7c82603d482735c47fddced7830",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-common-slot|2",
+      "sha256": "bf0a91af0d0ac0a2f46d71e7d23192c6be9012de8da6f323b734f5734e932c45",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-electric-bill|1",
+      "sha256": "74d4bd0868ebf3b3e09a7eec87b1a29f470e005e20af4ba056b89f8f24c3de9d",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-electric-bill|2",
+      "sha256": "8d9e657c5c71361f1a9e11ccd45d4aa9b2962358e1b9edf2f65d1c51339b85f4",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-floor-area|1",
+      "sha256": "ad758e99ae866abbf046188c6b31b00f511c53a19f7483690fbacda1f3336df8",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-floor-area|2",
+      "sha256": "a3eb079a6726b76562fcf414130c1017abba41778bbe814e6a06b5ca8915b95b",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-gantt-delay|1",
+      "sha256": "88a0ae5e177d58ccc8ad268bb8fc432b5324d55a10f08c570cedb4034cb0cf37",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-gantt-delay|2",
+      "sha256": "62206d15e068a071a385f121aa2363a336518abf85e2cffb00e1a2d380386902",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-german-invoice|1",
+      "sha256": "04b7792161029812a48bd9ace85ff1a77034498502061155e9457683743e9bab",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-german-invoice|2",
+      "sha256": "0b0cd566c4d8c796979cb9c5d78e15430f05af4ddd1e0c6a6dfaa24f1ba1df67",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-growth-chart|1",
+      "sha256": "2374ca0f5143107141bb9777c49845c90293b466770c276d891ccca9de58c8de",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-growth-chart|2",
+      "sha256": "36afab491d4a9b9f57a9d59a382c9c70843a2b1e021caa7cc5a5df9021d893a2",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-receipt-vat|1",
+      "sha256": "46a2c147e8d4ae2a65c6f9ca41d6258443ac04da8c44f27c0ff7c8582eae7237",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-receipt-vat|2",
+      "sha256": "b874636c1875fd25b39c873ac2a2e9f10b3e32c4fd051ecac4abf50a2ed67bc4",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-route-closed|1",
+      "sha256": "6587d7980aab484c63106fb823963554961a031a6cd7aa7c24b5834f36f6059f",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-route-closed|2",
+      "sha256": "8d511f534abf825bc69b9bd951babda2c3c6154638f5e359925db35066a38fe1",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-sales-filter|1",
+      "sha256": "b427ca98acf74a99572dc24a1b25f397a68ebd768dfad86844307abe063948f9",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-sales-filter|2",
+      "sha256": "13a4bc0c61e6e0d02d81fad508159cb755ac24fb425b10969619f4b5204cc550",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-train-holiday|1",
+      "sha256": "fb9c5f7df131c4400eac88c298aef02997499b5f2e88342125c162490a1112e7",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56i-train-holiday|2",
+      "sha256": "51a7de4da4c344961617cec03fbc4aef1a4764f965ebbb42d7a0652ee0f6d3a9",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-common-slot|1",
+      "sha256": "690bc65d26ec9ff3d131ff1ea1e9a28ae34d462f32b2666301a6549fc7b617a3",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-common-slot|2",
+      "sha256": "d5cfe188a9e34928e3ba5fef5df022ac759cb62f8fd34c0637e67a29619d1e16",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-electric-bill|1",
+      "sha256": "70c438f9a9767d8012d0b2e29f130ebb19e1e6e85c2d836551e78bec8392bee0",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-electric-bill|2",
+      "sha256": "fe2d4d1464e7e539e61064c4c528a6f61734fb707e3d7fb6e8c38d9606806e50",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-floor-area|1",
+      "sha256": "9dbb208f10f998335dd1d3f4f85b1b39aede1de61ec6c52d878aa1b76157f9ee",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-floor-area|2",
+      "sha256": "ed162d8453e6b77c953eba8d5c00e99599dfe98147b0e8e149ed8895bc16d795",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-gantt-delay|1",
+      "sha256": "45d1500fb55ef913dce69a1a028b8c5a547b9dcd87b981db2e38ae7c3dfebde9",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-gantt-delay|2",
+      "sha256": "3b56942b52f601433cda64dfb6a4a51cc4a1bfa6acf81574ddb0b0e5caee1355",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-german-invoice|1",
+      "sha256": "f6713c1d57e9bd5db105aeee3b359f89f4dd33e60b0d7cabf5764fc966953621",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-german-invoice|2",
+      "sha256": "24a4ed5b91b67152632ec0b7fd0031e1aa707e2bc48fac8e5559abae6180147b",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-growth-chart|1",
+      "sha256": "4bd6de170faaa760c3ba3653dd19794c2ed9b27226a5dcbb4d80ebe8ad083900",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-growth-chart|2",
+      "sha256": "81dd3a750cf13e82a09b71fb8e90549f484fca6682dcdc667cc0cc8dcb5e036e",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-receipt-vat|1",
+      "sha256": "4efe385c3290f62878e9135709f5e9642e208134a30aa623231c266c3c71f6b2",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-receipt-vat|2",
+      "sha256": "d280b9ba55d59936f9a3ad1d9e6bbe82b10b15b98edec63048b2b4d2b36c5ca9",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-route-closed|1",
+      "sha256": "04d9ed5a1a430ee766c6b6dfca848fd5f127561fd16faf441b52c75f8df8212a",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-route-closed|2",
+      "sha256": "49687a96cfb9711a93771256fc6c2987c3a5c0aef7ae35f1ba2430042bd6eb33",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-sales-filter|1",
+      "sha256": "d2f3ddb6b3c540a50827aedd8a1633b72c0cd379b4c34786a3f9da3c5f629a89",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-sales-filter|2",
+      "sha256": "1bb7f9e932c83e315a2ef8aac157cdfe26a414e066198d9f5fec64b60649c3d7",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-train-holiday|1",
+      "sha256": "fc2709e69c191bc57f859b21bcf2f9b2010e51fbe4054967ff490efc68e62667",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56i-train-holiday|2",
+      "sha256": "3b703c43ebae5b313505444024686ec83bb1ce7cb3dc0b68877472c7b557106e",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-common-slot|1",
+      "sha256": "991e9711f62516e837f3e475ec4ac33c5726ff6d4ae8b702a15599a3496acdf7",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-common-slot|2",
+      "sha256": "dc9b824dc4cdedadae8e670e54847d8d67dd5f826fd03616b0236be3aac1d947",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-electric-bill|1",
+      "sha256": "f6a6ef90fb191aae49ab29193e05e7443dfe771b49a9965e8ecb698b94e0be6a",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-electric-bill|2",
+      "sha256": "ecc4ac352233eb1cf0419d4cc3edfa42fb8b99b297d9b660f38743c0bdfeb472",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-floor-area|1",
+      "sha256": "6758a30796326bd2dd24797548192f3b63666a620c88f455410514683a53374e",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-floor-area|2",
+      "sha256": "f1046aca42a907bdfbeb3805d6a62df7886f64266f470bdb0cf681ed7c298744",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-gantt-delay|1",
+      "sha256": "8cbfee4107f8ccfa25ab399bbb8ac13297da85dd55e3bf910d837669e3e0d02f",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-gantt-delay|2",
+      "sha256": "c95b6ed6c37d89e650229d84ee11fbc99c13e24ac488883f0bad4857a87c2067",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-german-invoice|1",
+      "sha256": "02822ad1b10d2509b77edb69e0ccea2dbcd5e2582b6f215d3f3a87fe0bb56094",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-german-invoice|2",
+      "sha256": "a584df8ad88e79d9720ae4a4e1ead505056c1caf12404f0cc692df9dd2b31a4e",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-growth-chart|1",
+      "sha256": "158ee170e2ca60ba4b540bc371bbc9ab5421b8d1e51a806b7bb229eed3f1cdf6",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-growth-chart|2",
+      "sha256": "fd9b7156caae3d6ccee707995b705e685ff7ae60c94d5e1d7beadf7ce9c2f88e",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-receipt-vat|1",
+      "sha256": "fcb8e9ced09aae681613e22f4fa4b7aeb532457fb437a5a971374bef0bef2004",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-receipt-vat|2",
+      "sha256": "3dc78a50add1068424b27f3fe7c00eb48dcbae8c92cf8c27c82b3553eef313a7",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-route-closed|1",
+      "sha256": "ca1089aa91b3e2cadc44db0fb79097ad31743c0c418866bd1bff7939c6525410",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-route-closed|2",
+      "sha256": "604323fa85a611b3304febde4c6d8b4b84e02d8d0dedf213eb62177f32e27fc7",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-sales-filter|1",
+      "sha256": "aecd7c585d291060e7c1fcb328067a893b43e864bef943d262f9da6c9aa9e7a3",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-sales-filter|2",
+      "sha256": "d6eb56fdaed748b0711873ea2fd9250edc9226a464e42889c19f51c4565e3a00",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-train-holiday|1",
+      "sha256": "f4b5add3215c2856c51e3e14cc714ed2be9996d7c7a9f9cbc6bb07c3f0725a1d",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56i-train-holiday|2",
+      "sha256": "c5d45171502d47119b73c68a8bb923e4ef77d4d3691c80c44d0f67848952edac",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-common-slot|1",
+      "sha256": "073bf2aca82d588eb6b640ad9b0596124f9d9615f81125686260cf44743e617b",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-common-slot|2",
+      "sha256": "8a82b525243aacfc42baab0725a8fb70a8e1b195fa665e3e9782d92453b97588",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-electric-bill|1",
+      "sha256": "d5ce3ee0e877ce689137e0cfd94cfb61d84e36c7e9cc6227bc5720ab2d649a5b",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-electric-bill|2",
+      "sha256": "153da6a6812d71317a0d776a0a9acf96fb6724afaa2fc10cc4b92f8ec7487af8",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-floor-area|1",
+      "sha256": "62640effdf6f848ec4b88400c321ec0beb968ea3c057ae06fdd852954df5eae2",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-floor-area|2",
+      "sha256": "759076a766010748b5cc37d5c674a2ce6273a85214dbb77526ff0d11c3e1428f",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-gantt-delay|1",
+      "sha256": "190ea9247291d3718d4d51ec0edf159a9d2b2f1d9af1ffbb3ef1bff2a9ac04ec",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-gantt-delay|2",
+      "sha256": "4952f8b642c6aed9a2f859ad6d7e1e0cedade597cc0f59204b03c5225d031861",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-german-invoice|1",
+      "sha256": "3bf4b8fa16208cbcf921450413db084c24e69800f0df98bd0bbc1332f6565e9f",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-german-invoice|2",
+      "sha256": "af41c1917f60b70b011c12ac995bb261097e54a1d8942fb4862ce4a3461ee777",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-growth-chart|1",
+      "sha256": "e96dcf1a7cc916a4eb2edf76e4d4ab781448cfd4f0ade9d21a6bdb07f7d852e7",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-growth-chart|2",
+      "sha256": "930eb3d53b4b70bc2f652e98996a3d60b4882c81166669e4fd857e1f4b03ba44",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-receipt-vat|1",
+      "sha256": "1a6ecdad133a107564cb808e3b566f65c8700043cf3e49cf86fe522e5a93bf84",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-receipt-vat|2",
+      "sha256": "978715c6193dc74088a2e0d00a260927c604d3f5f6cc6a1af2d7c1a51798e89c",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-route-closed|1",
+      "sha256": "6168945a190e64a89cfe4e6333b35fda657686add10b046c6b8467293408a2f4",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-route-closed|2",
+      "sha256": "849f59c48a95d17b38e5ca5f032c7718deda5acc063c63e496e85753cfc0e1d4",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-sales-filter|1",
+      "sha256": "66f4c20d78586b233e70aec0a51f73c51eca08f03f36c11dcb67bb118d2717bb",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-sales-filter|2",
+      "sha256": "6cdbcde99db148d9f490421f71ab5efac9544fec2f8d1168893fe1208ac73221",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-train-holiday|1",
+      "sha256": "648e0be95a9e27e27d11ae4fbf035db0124539b5246f6ad28c2c23153de472a6",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56i-train-holiday|2",
+      "sha256": "41f645afb80a3f18a65426a4f6c8008c26284388956ddf3cf2c1782e3484382a",
+      "returnedModelId": "claude-sonnet-5-6"
+    }
+  ],
+  "publishedAt": "2026-12-23T06:50:34.648Z"
+}
