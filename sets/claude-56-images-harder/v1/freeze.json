@@ -1,0 +1,19 @@
+{
+  "set": "claude-56-images-harder",
+  "version": 1,
+  "sha256": "515e7fa167d58f323a3d1f239a734c18ce5b108a2bf8cdd63666aa0899fa63f3",
+  "taskHashes": {
+    "c56x-maze": "670a898bfb7d4fad7948521bc97853d66bd7b7c8fb93932d9a9d7b604cda7736",
+    "c56x-maze-exits": "c1f3df644485494bdd0a2f806379625071dac89f5672ad0eb0b3e0883a80aa9e",
+    "c56x-wires": "722ebfe164047adff5e5cd175e51932b81fe98bc59b298cf3e487e17cf20ac02",
+    "c56x-spot-diff": "f599b420e5d68aeaa639ddaedba3335e7a91f508ee88fe69ad6b56b50ca869fd",
+    "c56x-islands": "b3cdd3bff8fdbb18492af5ae57a8dff60226aa1f0cef2f75a1f0bb1736217c11",
+    "c56x-arrow-walk": "8cb1b2ab0d59eba8f9ea9daf1e021646a29280f1d05bd8d4939af4bfbbfc9d18",
+    "c56x-pipes": "35b924935917ddedcff8a0fde7b6379e9880df2def72a3d7d1d896bf484fc479",
+    "c56x-shapes": "30f4b0cf21f4a6ab0b1df3ec794393c3714236529e1e17ca9aeb21088dc4dc21",
+    "c56x-crossings": "bca66adf415bc239ed53fce2da34793539e350f9c8c014e3d4955ce574433f1b",
+    "c56x-counting": "edb9cae8fed3c1019a0a2597255247b469ea00d90f76dbfe7db0122629f9d35f"
+  },
+  "frozenAt": "2026-12-23T08:01:01.853Z",
+  "algorithm": "sha256(canonical-json)"
+}
