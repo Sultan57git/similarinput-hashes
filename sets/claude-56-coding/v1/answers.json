@@ -1,0 +1,408 @@
+{
+  "set": "claude-56-coding-v1",
+  "setSha256": "6a8272dc32d06da53805112f7ac29c6745c131aab8b4176cf0325ea653fe508e",
+  "answersSha256": "d710b79f05e4cc5d275ee8e00543effc8e9e88a0179c9e549a9a6bc5a350b75b",
+  "answers": [
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-allocate-cents|1",
+      "sha256": "4b567e5127ef64e666e4fc9031a382da285c3916f6bda581825daa2a141d1495",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-allocate-cents|2",
+      "sha256": "b8f595294a2e1b3def9e5e001ed5954ffe54e0525628292a56890a7264ad31c3",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-billing-dates|1",
+      "sha256": "9ad592d9ac4c8b2567a2ef98d9a2b71622c1153c1b2683144e3dfa5663424143",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-billing-dates|2",
+      "sha256": "0794be2f2ebb1e70ecd0fc4bf520c241eff0622159a23bb6a5eb433e4c5468fb",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-build-order|1",
+      "sha256": "882780683e01a9598d2fc6f17f13ac3412f9d74e22c9580f2bf5a2c0e834c7ab",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-build-order|2",
+      "sha256": "98567c2ea082f78d3e8d6351a5938d6d50796a39d9b5f4cef8a7ae9142ce2177",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-business-minutes|1",
+      "sha256": "33e6b3f79b55d4f0eacd1e7612f127dcf21a03fe484cfcee73d091b235866f74",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-business-minutes|2",
+      "sha256": "878181115f327f842b3b85eda1741a1e6d370f7f51dd3134afdba9cf2ef13591",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-compare-versions|1",
+      "sha256": "dfbb9844aa28c56818ae1c2b149e8646b4a583c8a2cbba4c12a3cf62606185f4",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-compare-versions|2",
+      "sha256": "f1e58d55b523b7ed24c779320fbc20d208ade7e266db1277506452a109373af6",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-evaluate|1",
+      "sha256": "3fe4618edfc7930c784430c6c10ea3d9479a002ae22c0be20154920275ce15a9",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-evaluate|2",
+      "sha256": "15b4a01aea162258a66e4e727840069d63150e7ad0a1538f8c8b8e20afbe2c38",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-page-ranges|1",
+      "sha256": "b22c058b2ece5ce229ab7ee7b71e4bd21597ccadd4c974ede70bcec95e608c26",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-page-ranges|2",
+      "sha256": "fe9b4ed623cfc98e50f98a5759110aa2d86cfc2561d70ef2d2f6bd1a94dcca78",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-parse-csv|1",
+      "sha256": "36df24962c2a487b793b7f136b11327aab1799932accd7f66cb61c73926fa8ca",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-parse-csv|2",
+      "sha256": "5278f88c15b4f30519d2005e59441758be4e0ba796aace3f530fb759525295d5",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-roman|1",
+      "sha256": "739d0d6bb6df3ba019fe6e288a270cd6091d85e97ec64d00d90f29249916e211",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-roman|2",
+      "sha256": "94ac4fa95bd1d4cc28a2f69509fc1001f8aa378a1773e3f6530fe52aae35aeeb",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-validate-iban|1",
+      "sha256": "75278a261f03c6877bb49cc275a80c80139dfb589c7c6b191c8089b7b5716b61",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56c-validate-iban|2",
+      "sha256": "a33d70cb106b56e774dd99c3075d3e1a71519bc13e06aeea6cde4b97439feeed",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-allocate-cents|1",
+      "sha256": "cece19826a3e6ff0767510970d66c0531efcb8d4af4b263da47a3eb16705126d",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-allocate-cents|2",
+      "sha256": "d0332f00974b840ca206483fefb5648c67de378d1653642d66eaf5197977b773",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-billing-dates|1",
+      "sha256": "0aad15b4ea9b1dac68e549db7641a1ee750918fa529725e640dc22d7f9c3aa8b",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-billing-dates|2",
+      "sha256": "68aee9a6ad5155b0e5b0063aa3bfb602d8c7c429e97802eedc2765e0a88577ca",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-build-order|1",
+      "sha256": "ab9fce27033ad41ccb34d4a9631020138262bd005d1ee177249ccd4c5241415a",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-build-order|2",
+      "sha256": "53257c151d0c3a7eaa7fabfdac826ce30748acdb7bfeee13dff6bb60eb475d73",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-business-minutes|1",
+      "sha256": "2fb939324984eb0bb819534e20a5aa0c3e5a5580fad06044d20932557adc5549",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-business-minutes|2",
+      "sha256": "5af675d5ab4547e8a72cbf7ea27674dc9006956b1e3e2e51115a4243c9300c86",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-compare-versions|1",
+      "sha256": "7cad02c69cc99d0accf76963f30825de9cfd1843b94886a1fca928c1e3fdaba0",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-compare-versions|2",
+      "sha256": "990f0744f6f87a41e7d194b6d504dd22943834a3d5a183dddd5da15e18c4192a",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-evaluate|1",
+      "sha256": "deb35a469179b3aa1747093605cf69a3d69686c51a0ccbd1030f6c3f474cc4a4",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-evaluate|2",
+      "sha256": "f01d6a3551760b4d352dd5abbb3e5851b10ecbbed7c87e718c1d67b886c44d90",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-page-ranges|1",
+      "sha256": "e853857277af746c6bf60d704f5f4993b0efa6da140f2716f1a12a12a3033a28",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-page-ranges|2",
+      "sha256": "65e92679a72a91ddc928dd857562d5fef117b2ba0ef402180d05bbecae8d715c",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-parse-csv|1",
+      "sha256": "53f17513fe17a2c0d9e08836ebe4d356a45c711e8af138aba1c6ba978ae0e3e7",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-parse-csv|2",
+      "sha256": "bc7cfe63bcd3fb9452285dce4a1fd7e64ffddb9ef8b85f7a8c428f4118ac0559",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-roman|1",
+      "sha256": "79aa3bf94e0bac0a21e505b0948f0de548ead1881ac1c70605bac95417ab868f",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-roman|2",
+      "sha256": "94895be545011808e4304040cff22db0ea2a8ee426636a26a00805823be69832",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-validate-iban|1",
+      "sha256": "678a2515c60c85b4d2420087530ef99b226e3ec467b9934c94a4160005b6af39",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56c-validate-iban|2",
+      "sha256": "9923317ca8d6d3c0bfd0e057d601ca43beda4415666ae08ca5fbe744da722fd1",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-allocate-cents|1",
+      "sha256": "e393e11a67e7a7cd54b8f2f01d5bf74c8052c0e0ec5da4aa5446309f999ac0e4",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-allocate-cents|2",
+      "sha256": "8930e32a0932afcf3edabd0fc3de33365c51074b4e470ee57d18fbbd4bdba385",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-billing-dates|1",
+      "sha256": "2a23ca29143b9d055ee14b3165366a54442105d55ee51b400313681f14da7304",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-billing-dates|2",
+      "sha256": "6ec9699252dee336295f37c35e2917c86b674e318854ad73bd225717220dc643",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-build-order|1",
+      "sha256": "e2ff62443ec1c43c8b6e2791c03ff5be54c929960df693f6b74735215cd60f4f",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-build-order|2",
+      "sha256": "9aee2d0911b5d47736dc494e85ef5bd89e03c39ef09c052e453cbb65deadc9ab",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-business-minutes|1",
+      "sha256": "3fb24450f875c4f699fd069eecdc86fb29651ff925e23ace96a95d9dee3a2b47",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-business-minutes|2",
+      "sha256": "144e0be23523ae55981ac285041e40074afe5c9fd2c0403e55935d2db7c869f9",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-compare-versions|1",
+      "sha256": "d322c9cbc211adf29fe8af125ea17b027f13ac945847e178e0d8bbaccc8d3500",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-compare-versions|2",
+      "sha256": "1d6b456bbf846dbc1449becac67f72eaf8fc8d306294327c3914a4e4f6f4b299",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-evaluate|1",
+      "sha256": "cfea6a4aca1dd88c68e7153059640f22405ce3608631bf7f1c250212625ebadd",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-evaluate|2",
+      "sha256": "cded57aead22bc75ff56786074ad231eee7800a6fe72fe64176cf3679ee6327f",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-page-ranges|1",
+      "sha256": "c00d8e619a494d945a4b666fc240452ce21e395b7f6b5cbe6ceeed6a4f9d95fd",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-page-ranges|2",
+      "sha256": "a98ef2cef1fb7704c92951af5e505fedb015878ffe7b9b7300e1619ddc0933c4",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-parse-csv|1",
+      "sha256": "f99e1d54a43ceb941c44fe53444bf9ea43724d0b54e1a14c8e26f9f1fd96fb63",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-parse-csv|2",
+      "sha256": "599f77eee6212b8d118299fde12173c327bee122f0a2841295340ef2c6442459",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-roman|1",
+      "sha256": "31a9229296271b017fe7a0ebcf69b08eefe179cc95d870280eff17e13c976c49",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-roman|2",
+      "sha256": "6c23f86455f9180068ce83114bdc6422e2564198dbcd9bbf089fc25e1a042042",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-validate-iban|1",
+      "sha256": "5739cef03b7ffbf639a9f5f57848523ab9bde2fd01ff98a867d69e34b39b92d1",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56c-validate-iban|2",
+      "sha256": "c53e6a06e9af637545e55dd6394baae9ef163b0f655c93bc1766a8e7fbc87eab",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-allocate-cents|1",
+      "sha256": "8f4b72486f65bbb780204d734741589a326d3a822d14e39b4768b63d28e5ff26",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-allocate-cents|2",
+      "sha256": "357f50169dd07dd10101e31e80339cafaa0c83a1d232985b3696e7d8f9b478c4",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-billing-dates|1",
+      "sha256": "d5408cac9c9ba4524862b370ca4c209b20a1135620c57202ff16049cef4d4b3b",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-billing-dates|2",
+      "sha256": "34f9bd6fe645e602c61f01db5a9f37372c2745e51e10834ee46ff73737dd6780",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-build-order|1",
+      "sha256": "77d80037ddb74624e4b356753fcad705ebf3022bd784659ee2a94b6d424761b4",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-build-order|2",
+      "sha256": "2947e3b70cb643074d56053c49b7a45242f6a90e7db702507af0bf074088145d",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-business-minutes|1",
+      "sha256": "22b4876ed74274aa28b146056466fc121fa66359859cad0bbd58106e17658143",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-business-minutes|2",
+      "sha256": "8b6eec643c534afb0224e378fe78c433b4254ab98889dd822d1ec575f41b8d76",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-compare-versions|1",
+      "sha256": "ea8eefc1d46eecfee0c919da15cf0623d8b75c2579bfcde8c968fdef1eb89783",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-compare-versions|2",
+      "sha256": "2d0b774a8db0dc63a82001ad1d3369783df8afead8917dde8ed0d802e0dd949d",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-evaluate|1",
+      "sha256": "9b1f383b9d0ac9d0f2d70dc83b00a72b99356db7ea2a0334a38d23ec5bcf5fdf",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-evaluate|2",
+      "sha256": "bd5fc47c70b3dc0d3a7782d3dafa16638e4a3d4e10f5ef7486f72b4f07800586",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-page-ranges|1",
+      "sha256": "b326a5265385f6e0a380b10d3cb15d142ee1b7215df989300f04ccb499279e07",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-page-ranges|2",
+      "sha256": "5662f25409d2e6acb094f991c6c041a28a3408094cdf330b8400ce44cac680c5",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-parse-csv|1",
+      "sha256": "8a4944a6dc57cecd38c6f9823708dd0d2900ecc50ac993a6edd691774adb55db",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-parse-csv|2",
+      "sha256": "21406df5627a2562260344eec9881e6ab3ec914558ebc1725963d8cd495373f9",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-roman|1",
+      "sha256": "26009937cc079b504b118203b28469ad1c1e68dd3f9b6d3dfc098eb629f4c2e1",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-roman|2",
+      "sha256": "fa8c565643143a991096912fcfb8c4c7b954400592e7ddda9dbd3d95bc728ec0",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-validate-iban|1",
+      "sha256": "35a6a093684b5cdd59d705079b2b51a01280cc7e49d819d0f65455766f9a2b63",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56c-validate-iban|2",
+      "sha256": "10dea06ad2d406edbdfca9655379b347389bb8a5113e3d094344c40fa40d7c68",
+      "returnedModelId": "claude-sonnet-5-6"
+    }
+  ],
+  "publishedAt": "2026-12-23T04:15:31.705Z"
+}
