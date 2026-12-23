@@ -1,0 +1,19 @@
+{
+  "set": "claude-56-coding",
+  "version": 1,
+  "sha256": "6a8272dc32d06da53805112f7ac29c6745c131aab8b4176cf0325ea653fe508e",
+  "taskHashes": {
+    "c56c-parse-csv": "cc0548e9a53a96b236d5845deb21c94027b397eb50b361501f22847ac13cbaad",
+    "c56c-billing-dates": "ed09683b44493cc687b3ff59364c58c204ed5d955f1b29dfe2e567803549c51e",
+    "c56c-evaluate": "c110c5cd4fd27b01d6c225acb4074510b6c71b203c56f4903473ece92dda2845",
+    "c56c-build-order": "d10543bf53a2b4759abef90e4bb54844f84b7f71801686daf20b7721644bb7e0",
+    "c56c-allocate-cents": "10159d98fb9d7b2590a03c078e6c5e1ed07c57bd2ca5dc80eabf34cac6723b8e",
+    "c56c-business-minutes": "1558cb98748739a477bd45f6511ff775acffcae37057138b26dcc4ed326ac945",
+    "c56c-roman": "bc0b200044bec7aa59a3bed15f056e04881318b645241660fddf884e135a9a96",
+    "c56c-compare-versions": "03a62b24133b7fd5c8be46cf14a5d73739bcbed3f29eb495ca1e2c36226d93bf",
+    "c56c-validate-iban": "834dddd1819340af87763f4ccd169708be6d8cee19958e5062909321a0e352eb",
+    "c56c-page-ranges": "aad7169792a61dcb44458b415a8d7b236119955173160df9db7c1ce0dcfeb0dc"
+  },
+  "frozenAt": "2026-12-23T02:30:28.235Z",
+  "algorithm": "sha256(canonical-json)"
+}
