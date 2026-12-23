@@ -1,0 +1,16 @@
+{
+  "set": "claude-56-websites",
+  "version": 4,
+  "sha256": "2367ec1bd61cf2ead03bd200df3bcba8553492396c9e3191626e873ed729182b",
+  "taskHashes": {
+    "c56w-design-fix": "4973143e00c677ad7c54c75970b13833a5ce4d5fe06364c8e8cb2f89094abc86",
+    "c56w-wcag-form": "7acd9e2568a9996fcdf9a34e85ccf163742f12bd0ef6cb0cb3ac4cf9f3687abc",
+    "c56w-reflow": "3e71c829d2ee9dec0e97b2728b8a82ecb145814a0fd74711b0f82fd938084758",
+    "c56w-design-match": "58e8b1c5587c300f28a90db576828d8d75130070b6820b1aed49fb5f72a988eb",
+    "c56w-build-from-design": "92e340dab147b6a6d1e8fb9c9c4c352c66f70ab8519072457cb76e50c6d27fbd",
+    "c56w-chart-from-design": "647c555b265e2323f2adc703b1c09b340267a05ebc38a43bf35a47f37628e478",
+    "c56w-gantt-from-design": "865f0b86eb7e0e0ff0594045491e6bc716bef0fcc09376fb5cef5e5ded3434f6"
+  },
+  "frozenAt": "2026-12-23T15:50:28.270Z",
+  "algorithm": "sha256(canonical-json)"
+}
