@@ -1,0 +1,408 @@
+{
+  "set": "claude-56-coding-hard-v2",
+  "setSha256": "79087ecdc089bed15e4df09819fb3c4d15f702470ac2dc2299ab9477256be400",
+  "answersSha256": "397b05fb8c92be7ad950bc19c0184d9ee7c2b0d18a214ef74f806df9be4ca7b6",
+  "answers": [
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-capital-gains|1",
+      "sha256": "c980344b1ab2d613cdd8934b5bf9d330b1b60dc073bbf24ae54391d69d4cd81a",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-capital-gains|2",
+      "sha256": "b67fdb5274227c4dd3cbecb84b2893f690f4cf38e27cd404b0a0a8c94596ff28",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-cron-next|1",
+      "sha256": "69979151095168a211bc8629a1c4fd90b2a681fe53cbbc3dfdd01c02951122d0",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-cron-next|2",
+      "sha256": "e427728dba1e84a6a0322c780a0b2d5f3c843f87d26ed1493e25ca8e3db40529",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-glob-match|1",
+      "sha256": "0201f48c1fe6b55f4b5e90dc5a69a4c38c8c570286bdaec7a2c13c33bb7c5e24",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-glob-match|2",
+      "sha256": "7f13dee8a99d9cdd9957c8134d6b3fdca6fe6d5251b78d4315c7005f2d9c147c",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-invoice-decimal|1",
+      "sha256": "ba8cf11addaa1c16521d193136f019c1746f6c814cfea76477b2636087cb53fb",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-invoice-decimal|2",
+      "sha256": "43069b13eef8dd2ec4b2f0a39054e47fe86eb0acb8185fb328988229fdbf0bd2",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-json-patch|1",
+      "sha256": "a0966f0891254ebc36bde95610b6e3cde8bdd97a71500552ec74cc15a8c1a700",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-json-patch|2",
+      "sha256": "2e6d40d0c148f9e3268b894a0d1c673c84bfdd73ab76e8f05cf8da81b28cf4b1",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-justify|1",
+      "sha256": "6e6662408ebfda19a357f77e64d32ba31f900f4bce1b8c7d1fd830d0c9855b18",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-justify|2",
+      "sha256": "b3d78c4a17c77fdacdec2daeed447c5370280354a855d307aff09a62aa90ad6a",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-shell-split|1",
+      "sha256": "286fb4da7a786182c9940a52a1d08f7ae9a871d2566a516ddb866d13dd9d8978",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-shell-split|2",
+      "sha256": "d7ced269c12ab9a5e31d4d7dc8255580b2a867b475ca982d1823a456d72033c7",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-shortest-path|1",
+      "sha256": "ad7e3faf2512f845ac03054a04460fe4f9a449e40e79ade4ea5dd8d181aa1d34",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-shortest-path|2",
+      "sha256": "c67dcc532c445fdd2ec9401dcbcee291dba02409df53dd81375c9ab4af4e4a26",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-spreadsheet|1",
+      "sha256": "aea5310f43f5c4fcdcf0be2f555b3d4bc51c53a05107e973b742207c8c1bbc94",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-spreadsheet|2",
+      "sha256": "7c25ee9efb34981121b28ed8e9a1818cf334c3791c4352b9c12537849bfde1ac",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-token-bucket|1",
+      "sha256": "fc727076556ed452a879f3ab0892cffb8689a5f97f5c9c0021af24804e9de205",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-5|c56k-token-bucket|2",
+      "sha256": "6a32cca05fbfb94b5d896840214de8fc2180fa50e2db094d2ccc0fe6f6f5ae6d",
+      "returnedModelId": "claude-opus-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-capital-gains|1",
+      "sha256": "2e3ad940590ac0b2e2b60984fe060998064035dcaed455c28337702676d8bf5e",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-capital-gains|2",
+      "sha256": "969f6569503edc761ab01bdd803e77d95201d869e82051c0a9b3e5b815648a9e",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-cron-next|1",
+      "sha256": "99fbc5cca2b46b9610ecb183227e99a4c349bc9056b8338a884fd6465882917b",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-cron-next|2",
+      "sha256": "d73799c715ecb32226565c86eaa55b884676fbd53773c0d871fe4c53e32a54c1",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-glob-match|1",
+      "sha256": "75dbb7698cc342e6e7d84e5545a0313cefa4e181cbf3657a0975226806ec6e54",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-glob-match|2",
+      "sha256": "afd166d2b713963538c856d701fcbc594d7e937d78fc9969df3fdc818120d271",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-invoice-decimal|1",
+      "sha256": "39b4d176018cc1a7778d255aec5e8e194d51aca1b4f91e8f7969a74010b621a1",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-invoice-decimal|2",
+      "sha256": "910393c2268e217fcc5a23284c0e770720a019cdcf6434d9573f58689b38f7eb",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-json-patch|1",
+      "sha256": "d713b5bb2925aeb0aca7659ce1d45b1818428f3fe972991af1f5aaca880e5f15",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-json-patch|2",
+      "sha256": "72bf705fd976d7ca931700fb460a16f17001f4c88fe3feace2582730b09a0624",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-justify|1",
+      "sha256": "71c6cc6f0a6a1313e468d8564346ef9c8fab092752bbd01ab254e8a762b90ae4",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-justify|2",
+      "sha256": "928ae4fdf4abe8854811975e14550834d25d2b80621403ed3b9d159afa671212",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-shell-split|1",
+      "sha256": "8c45ffc936fdb9872c5404e41af081c82094cdfd2e9e3b406596949893a8a2bd",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-shell-split|2",
+      "sha256": "c439dd89ef1b414582029bfa165c6b2dbac2dcba68256e94d2092b740caa69d1",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-shortest-path|1",
+      "sha256": "c0e80040f5ab5d82065406ec17f5488533a5d34e4c9c0ca19645a4e2fe668bfe",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-shortest-path|2",
+      "sha256": "b444159535bdc5a35c2a21569f131aeb7fa7b2f1c195d6bec7ca6e2cc43a3b0b",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-spreadsheet|1",
+      "sha256": "7d3634c0aaa553affea6c31c06f8304263c227824bc0a62053f712adfbaf7e74",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-spreadsheet|2",
+      "sha256": "4fd523ed4f48fc1b4af0f1c91179b1f59c71c560fdebc387b2d84eedb863570c",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-token-bucket|1",
+      "sha256": "9dd0e6cab721b65ddebe313ef72365d7557c94baaea4c637cbdd323ddefe683d",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56k-token-bucket|2",
+      "sha256": "40255d904d27ca6d536396c34c7299fffe8641dd19a6c1ee7f37aab3a12432e8",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-capital-gains|1",
+      "sha256": "c080c3161d93e69b55dafe4d882254687b50846c5256437eac2d6ee9a90b85eb",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-capital-gains|2",
+      "sha256": "9e5c93a349d08ab2f75318e85b05363554ca77dffae3c085c47acb7a52ae07ba",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-cron-next|1",
+      "sha256": "4904d33ca2a378da170865061c1593e25988a6d3fded37f7ea0e16fb5034cb3b",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-cron-next|2",
+      "sha256": "f9d5e6a1908f87be6a701591189189d3b8b438e484ccb983c67906d256dd4746",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-glob-match|1",
+      "sha256": "63b584b8a6ff1c13477b3b94d7cc40694b70894999342e5010575a8767e89941",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-glob-match|2",
+      "sha256": "e89e7d91e9271503ec2095f45fdc1ef5fd3d21c8947796ae9922312a7e4e7723",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-invoice-decimal|1",
+      "sha256": "0bf553e12ce56c696542719b83c6ae8575ea6822824eaecc8673b2fbd2e88460",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-invoice-decimal|2",
+      "sha256": "83e922949416af6e58ba2e971482bbc574b69e248a1ca24098f2e0b31a895c3b",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-json-patch|1",
+      "sha256": "746c0d7517c5428ae2b1a3ab9e7522c5ecedcbf38799edef7be7f15ed3e2b146",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-json-patch|2",
+      "sha256": "0dd07ca9be36f2dd0b57e18c8502e9ad1d7146e30b11a64b061ce2ac6059cfd8",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-justify|1",
+      "sha256": "f2c81137c623e3cda8b6f0ad34df3b5a73707da9d57d54e85d570381c567bbd9",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-justify|2",
+      "sha256": "54aa8091d8ffa2f97556f09d8b81111e47f59e0ee63543df6886325b9e09e441",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-shell-split|1",
+      "sha256": "16cb60a06aa6686cab57e4814bfd2a2128ff8eff3690e9b2b6c2b6b3b23406ee",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-shell-split|2",
+      "sha256": "3c9f12d9729dd408df1cd525d4cee8d53171ff3059434ba7f78ac3d5bbe9a623",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-shortest-path|1",
+      "sha256": "dc321cbd5f9b18c660650b7f2188a00547a1d6d2875e0fb74af4d012ae65bb5e",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-shortest-path|2",
+      "sha256": "f32bce73ca259c510452c27c7d2f9dea522804674165913514def31a9c919e7c",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-spreadsheet|1",
+      "sha256": "27e5c08972fad111f16b541399d056e44bd7c81787124c86194d156b866ff9c3",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-spreadsheet|2",
+      "sha256": "2221c8c19d6c3305b520f7110222ee562afb4b9efa35f2c122f4cbb067b94c96",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-token-bucket|1",
+      "sha256": "034f4dd5b3710c5e6f5e059cf39115b148bd8795d71810f5deee4ba5c1b1977e",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-5|c56k-token-bucket|2",
+      "sha256": "6602058d258d69d0482d7525a7ee8b6033a8e54ec52859139b5eb393d2fcbaac",
+      "returnedModelId": "claude-sonnet-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-capital-gains|1",
+      "sha256": "a6179e34db65ab30c90a05a722ba9c6f398543374a97bf52bbebf93626b8cc33",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-capital-gains|2",
+      "sha256": "c39061b9aab554b6ef92acfc392fb8024b99c6b0e697bb94d1bf4f316357066d",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-cron-next|1",
+      "sha256": "6c402a6fe44f40bb43d029c2b3cc894719822c8efa1c86c180b09ff0f9b55542",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-cron-next|2",
+      "sha256": "b8d3a6b6232e28f35de5b409bd15cfc2f5f4d5bda40cd18bc3dc7c6677ebb63a",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-glob-match|1",
+      "sha256": "0827e2e90138a5b3677ccd1e311be4176798eeb8f3496f5f6e9b109c027e54d9",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-glob-match|2",
+      "sha256": "964fc8c27b815b75e6c60ab565582bcb51d51b8223f1296b165ce7eaba81cf2a",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-invoice-decimal|1",
+      "sha256": "b9bcf2ebd5837994c157b2a9a96f13fed007f7e2bf3809b77c2881d31136357d",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-invoice-decimal|2",
+      "sha256": "9953bfb153bd50305924362bf57cfd4e73372a0c5cc848a710afdebaaf139f99",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-json-patch|1",
+      "sha256": "413dffb04ea8ea6895021e7f618c3c513149b3b0f49039950dc3be5066a1756e",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-json-patch|2",
+      "sha256": "8d7c1a44f7b54f17b699d566fc8cecc23ed6774d059249ed38cf9098910642f2",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-justify|1",
+      "sha256": "47415eb812e7b0461edf5cabd1f4cdd75b39c2e9713bcd2b106c45e3c84e729d",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-justify|2",
+      "sha256": "36e1b39cf169d85c638441803e931b5e2bf40ac0301e3a93fc928ab40a7c5594",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-shell-split|1",
+      "sha256": "546c04c15f5c1561e8a8cbb9df5907ab0c452e277d3f6227b7e853bca7efd527",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-shell-split|2",
+      "sha256": "4beea9d315e183ffbbb99253b24c48fb497b2b3eebe4b7236ed9417d989e07ce",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-shortest-path|1",
+      "sha256": "5a644a721d6049f47a976801d8bb84608be088355d1bb4abfae8f52f6dc8e33c",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-shortest-path|2",
+      "sha256": "6ec603c175cd1eb327667acf781810a1f26410219b1dffd3a605eec93b418af4",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-spreadsheet|1",
+      "sha256": "1b69efa11077829901a8e7425fbedcb0610317352885d70ce3a41666ec077cd8",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-spreadsheet|2",
+      "sha256": "84a0def217599d309ec3ec16ca28f3199a3640621704e905c19e9f616b913bc4",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-token-bucket|1",
+      "sha256": "495341f91eea7751690f6f8610333b974ff56c6bd123408709dd83cc96039df2",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56k-token-bucket|2",
+      "sha256": "4c3054d9ed6719b664b6d9cf92f6e717bce8aa855e3621b153bac79ecd95466a",
+      "returnedModelId": "claude-sonnet-5-6"
+    }
+  ],
+  "publishedAt": "2026-12-23T04:15:17.014Z"
+}
