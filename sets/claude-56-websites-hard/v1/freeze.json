@@ -1,0 +1,11 @@
+{
+  "set": "claude-56-websites-hard",
+  "version": 1,
+  "sha256": "cbee0821d2fd8795dc26b371f48c359989b2b320d1fb215055885f7aed18861b",
+  "taskHashes": {
+    "c56wh-diagram-from-design": "27ef5de2bd1426597595ad00dd3ef007b0a22dafaadd88bf3c4ea88daf19cfed",
+    "c56wh-parallel-from-design": "81fe771c19ee7389e0e4c3c0510270e53d8a045ad8e789d9213700fb0f013e4f"
+  },
+  "frozenAt": "2026-12-23T12:05:26.301Z",
+  "algorithm": "sha256(canonical-json)"
+}
