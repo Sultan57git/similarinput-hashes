@@ -1,0 +1,19 @@
+{
+  "set": "claude-56-images-hard",
+  "version": 1,
+  "sha256": "0841c890b8df175d849160be0d10148ffc3cecb9281f35cacacd8557f2adaeac",
+  "taskHashes": {
+    "c56i-receipt-vat": "309ee9c97ff1b9ebf0bd0bbd3aa4ab6b04a90f41ea8312f2b7482ddf242e461a",
+    "c56i-sales-filter": "2efff2e3cde24546f054adcf6ad55ebe0279b66b8bef8817deb39c853f12ef7f",
+    "c56i-train-holiday": "bd32068e87769551016def9972fbca4e8356641ece17f00bd4b05fe7dd7d3d91",
+    "c56i-route-closed": "f51bdf8d16d5075f44f5a50e44fb3cf9c3392fd3581f40d3406118362f5c52cb",
+    "c56i-floor-area": "65509fde9cea050088422097b821433315cd2825473f9f08c55e8b3a00654d0a",
+    "c56i-growth-chart": "dde2194f9d5d7bdfcca0411da4214b7f34d2f0b5ebf523d34bccdc149c9bb6e8",
+    "c56i-gantt-delay": "e3b01180efac09291dde5d0c2c453c534d17af6250b8932873f271c7ee12117d",
+    "c56i-common-slot": "011cc03a885f41af46e6e756dbe71ba53f3275fef6bad90393ac5b4d82ed943f",
+    "c56i-electric-bill": "f768742e54ac2e474198dfdb377e6a755a3b4bcf90cec2694a7a097f2a2d2102",
+    "c56i-german-invoice": "7e690561363bf00e8e195239857bfc0ef7539634325eeec56d4708ed3ac5f07a"
+  },
+  "frozenAt": "2026-12-23T06:29:31.455Z",
+  "algorithm": "sha256(canonical-json)"
+}
