@@ -1,0 +1,168 @@
+{
+  "set": "claude-56-free-advice-v1",
+  "setSha256": "5ab5226152f36d65d605279c70e0bc2ea0209a884f95aaa035f2cd1ef009485d",
+  "answersSha256": "70167f8f8e9a725cfcd60d235c1f5d1925dbad430cf32d909bff0b3d322f5dce",
+  "answers": [
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-bedroom-paint-cost|1",
+      "sha256": "0edacbc2e934addd1d99004a6431589834ddee71518aaeeea82d48ec50d0058e",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-bedroom-paint-cost|2",
+      "sha256": "63e0fe3f76d0ae659d32132e69083b54aa223394d227864c7f105e20f3718baa",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-flat-bills-split|1",
+      "sha256": "5c5ef474ff51194bf23fd350007fc48f5d9c291caf1b4c602f3dc2ba720ef6cd",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-flat-bills-split|2",
+      "sha256": "d1413273a5ea259365a85a93b7bc94498b7437aa9dd998e18d95e0de0343c1da",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-laundry-day-finish|1",
+      "sha256": "c487fdd7f04551001c6b0d608da8551b06681442b2a4c26b20ae30a4a35e65c2",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-laundry-day-finish|2",
+      "sha256": "c487fdd7f04551001c6b0d608da8551b06681442b2a4c26b20ae30a4a35e65c2",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-lisbon-kathmandu|1",
+      "sha256": "3fce5f924747e0a6ffdb944376a7ba221d1c5201a5ee4d6463d997d1937a8d58",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-lisbon-kathmandu|2",
+      "sha256": "debae3ed4eaf59c240f191e7abd4eb719f76180ce0fe0a75e59dc29789bf4219",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-revision-finish-date|1",
+      "sha256": "b942c0e14c7dc17aa31c150534d310f96b56ece6f1397c815d9f1a34ec6a8328",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-revision-finish-date|2",
+      "sha256": "c33de7edf620f56b18e8f754eac51958fe8be4f979df9a43495ce110afda948a",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-roast-dinner-start|1",
+      "sha256": "12d4afcb47d889c47e0eca06a58e639bea26c6de3fff40aea061ba031042d205",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-roast-dinner-start|2",
+      "sha256": "06c2cb339f4f2084b0b1a2a5d527365d8e44767950d012a59f7720d2a0b0a0a0",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-transit-pass-plan|1",
+      "sha256": "a6ee41fc3f86d9df71dcac2bc26b63ed991a18ea2f9a36b5a10afe67359f6bf4",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-transit-pass-plan|2",
+      "sha256": "faaca7f1dbbbe3e760dfb97f93075832a43453690cec47f4997f5a662cfcf75d",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-two-bag-packing|1",
+      "sha256": "a1ab9afa16c0b8e1f74366c3f3bb0da57b618d7d041b05faf50955e88a73b3b2",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56a-two-bag-packing|2",
+      "sha256": "d699bddcac5bc06beace693e6a2d1e6e2fe12e74f8143f15976e8457eb637735",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-bedroom-paint-cost|1",
+      "sha256": "2cf3aa547cfdbdd3b6bb3c6667f5c621b261075644fba578fedc1cf6f152acc7",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-bedroom-paint-cost|2",
+      "sha256": "b5366690706e8af9506db57233a3cc59f8c65949bb764202b6fff84411834218",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-flat-bills-split|1",
+      "sha256": "527aef0b2a286291825acb8a6cef46d42182d5b02d0c8b914a99b54fc7fc0dd2",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-flat-bills-split|2",
+      "sha256": "5692a09465b4ad43a55b87dc8dc0822f2a4b3a621fc6bfd49aacf34e7458a801",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-laundry-day-finish|1",
+      "sha256": "3472b36a76a0c47a371fb84b71d33d3a5a743bf33df2af90726965ca99ba9d2a",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-laundry-day-finish|2",
+      "sha256": "507bbe2d31f4f6049905bd170ad2f966b75f0821ee109ec03f9d3f3ea348fee8",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-lisbon-kathmandu|1",
+      "sha256": "7b1f5c4eccc9468b17916128ec5d974039dbfb4982fad36f9c21eb4cacd4fdb5",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-lisbon-kathmandu|2",
+      "sha256": "1412f00200d344b6b44850e8fb3a5b9f3b0483a218d897bdcab800c87b6f74d8",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-revision-finish-date|1",
+      "sha256": "0d82ab79b6e9394e00d4179375d0d88805a9663c29ef22e5e19f361893f75f1e",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-revision-finish-date|2",
+      "sha256": "e1ccbae4ff60025a8caba650590d9017553e6905846d32f31f695727ad3a8e15",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-roast-dinner-start|1",
+      "sha256": "b5c106779d79e8dd8d535a61fbc0aacb6f9a89c49c451331909e74325166839f",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-roast-dinner-start|2",
+      "sha256": "be37bac4f9e814edfa7dc5399433a89c9be14abdb0c1483d7aae266a73e6d7cf",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-transit-pass-plan|1",
+      "sha256": "b7e63c22ab34db571e8fc0425fcd1225e060ced83064dac63221f5b7b09d102d",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-transit-pass-plan|2",
+      "sha256": "ec648588a78399f8a55ec45acb8e1447e73f6fb75eceef3717316252ffdecdf6",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-two-bag-packing|1",
+      "sha256": "c94bd8fde0f76f7fbd1202063bb0f1e9f7fd28973e8399f3db38baf420592c09",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56a-two-bag-packing|2",
+      "sha256": "60499be7390e399362cfbd38408b8b401df8cadafe01e072de940de94c89719b",
+      "returnedModelId": "claude-sonnet-5-6"
+    }
+  ],
+  "publishedAt": "2026-12-24T13:36:09.418Z"
+}
