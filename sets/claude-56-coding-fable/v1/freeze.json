@@ -1,0 +1,15 @@
+{
+  "set": "claude-56-coding-fable",
+  "version": 1,
+  "sha256": "b4cd87c301a644696cf742ea13e367183b05f53d803a648823d0fd939f06b5b7",
+  "taskHashes": {
+    "c56f-sql-query": "46641ddd720f4c9a8190520f4cc0b830cc02aa71a5496c9b08f2a54b74867c02",
+    "c56f-regex-engine": "a91ea2194a46602b733b0e6565c8c2cb361fc1bcce9644f04ef3376d33c065d0",
+    "c56f-unified-diff": "ec6c42865d103051d50db2267a5054657fdfc858d63e1606617aadf1a8ae8814",
+    "c56f-rrule": "0dc5594ecbb689bcc905d253d545c70837f75d05304ca0171438c50e52d55be6",
+    "c56f-md-emphasis": "9fb1b9ca4cb6d06bd25ad79b962a8dedb89817f96e9575a70adb51d63bcad2b8",
+    "c56f-semver-range": "4e3cb83a6fefc40afe029c49a5a5cac8637c94e2af38ec136b672ab0438bf076"
+  },
+  "frozenAt": "2026-12-24T14:10:31.328Z",
+  "algorithm": "sha256(canonical-json)"
+}
