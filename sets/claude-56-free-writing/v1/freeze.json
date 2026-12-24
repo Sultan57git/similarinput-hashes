@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-free-writing",
+  "version": 1,
+  "sha256": "412963db997b2b68ce3b9052b20e7a870cb579e3c7922d0b4fc3cfe34fc48719",
+  "taskHashes": {
+    "c56w-proofread-newsletter": "7c25302ece268914be648536d42f0013190c9ad51f243d22e6997912f167a518",
+    "c56w-house-style": "3e876ba3b0e258cdb1277a1f0699ab6aad40d2f421988f2cedcc14aa32da3bc0",
+    "c56w-incident-email": "51315d5bb1c49bef3653c0910743f0de06a7ffb4ee42ce93b18aa32e26fa350b",
+    "c56w-repair-letter": "b2605db5e35b8d6b54b5933b53116e4a6b70d6b7029ca49bfa8ec90602164ad2",
+    "c56w-product-copy": "6372f0f652dde290d00bdc6f0aeca9eaf6fa168dd1acab569bd8a62464796ea0",
+    "c56w-linkedin-post": "12bbd7cd0444beede48a0cb3e63993f6e99a2afa4cf5a96498a38a7632aed043",
+    "c56w-tone-builder": "4c90f576cb27eacf00ffb8ae97c55ca1fea141043420cf260548eaac07b5f9bc",
+    "c56w-open-actions": "5ea1657aa961aa45db03c50513429edafe0b6ef9bd6db7650415e77133a15bf4"
+  },
+  "frozenAt": "2026-12-24T12:45:57.238Z",
+  "algorithm": "sha256(canonical-json)"
+}
