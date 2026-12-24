@@ -1,0 +1,168 @@
+{
+  "set": "claude-56-free-research-v1",
+  "setSha256": "31488b470c6f25374b683af683e4eb445d05c3402d3b34f263529b71f30641e0",
+  "answersSha256": "8e719a445767773c87c3ce884bb3b09bfbf95eb92d95df76030930c428707a47",
+  "answers": [
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-boe-first-hike-dissenter|1",
+      "sha256": "2935ba24468f5356c171c62c45c883a5ebb37dba11aab509a88ab8aed0225083",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-boe-first-hike-dissenter|2",
+      "sha256": "4391d3f4f6a79a8062b1872b5a6a3457836ad5a3c1d52054660778479ad71747",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-fomc-before-first-hike|1",
+      "sha256": "07cd739f0dc1f072d610ec7f4b2e206d7951feddce7a20fe87819de3b35474f4",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-fomc-before-first-hike|2",
+      "sha256": "9bce3cabe232b47d0ca3360cd6a8d2ee2d28d7d258b0919e224601e4ebbbd1e3",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-go127-x509|1",
+      "sha256": "5f00ea2be8786a5aff7f99f6d3bb2f25f9085b43c963e1faf9a1e7b627a598f4",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-go127-x509|2",
+      "sha256": "34f87a816c640a2d7fd2e585e562958d2c6e6d92b14b510655863a17fd05cec3",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-k8s-august-stable|1",
+      "sha256": "4313f85f0d1ebbc6a9116f8f79141287d878fa517b9cac92d444dfcff8d5988d",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-k8s-august-stable|2",
+      "sha256": "3d84f4597c3405c2a07d778081c1bbfec8454817c5a0aa200ce6614f25dd259e",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-python-315-final|1",
+      "sha256": "bc4de5ab2d54aa026b81e9c0d01e6c95e612774e031283205aa598adb8ef8755",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-python-315-final|2",
+      "sha256": "9b1748406a8eebec585ca675f947b47b0dc5a2b711fe5e7744184421e7f699a7",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-rfc3901-successor|1",
+      "sha256": "ac575cc5dfa9eb6738561279c9a1c67f9d5c9b6d7fa84d0713c4ece1dc88a744",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-rfc3901-successor|2",
+      "sha256": "4a032f962c461f9204d2af897b6d057d7478e4dd56454bb8867455da8054273a",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-statcan-air-transport|1",
+      "sha256": "2405897a875a2cc31331483b1bb34aac9101753e3e218a3162b1ac33b3948c1c",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-statcan-air-transport|2",
+      "sha256": "8e48cc5b56c61d2e583800c94edb9547487ba762c5a6c491cc121e2a7e33f69c",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-who-malaria-peak-year|1",
+      "sha256": "15d01560be64c3aaec212c0f55cf25d2143c07cbd4fb99dc1562d281a9e631da",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56r-who-malaria-peak-year|2",
+      "sha256": "098650da4804593396d08e8ec860858e796fff8ddd48cd7b15eed69e4d899ca1",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-boe-first-hike-dissenter|1",
+      "sha256": "057f9566b6afb528a983449563ab04a128865893d3da03f6d1514a39116f7ec7",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-boe-first-hike-dissenter|2",
+      "sha256": "e64b0138dd8d422f80cfa61e9937f3aaaea11132b336208ea2e2c12c713f5808",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-fomc-before-first-hike|1",
+      "sha256": "fc848345ec2fcaa377fc79943f8f71727d1bd1bf7402b9411e24cd36a592a4fa",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-fomc-before-first-hike|2",
+      "sha256": "1cea15e7d73763aea748874c4ee65060125e0c0ae1b20f6be1217fb3d0ce8004",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-go127-x509|1",
+      "sha256": "cdf9b01228f47c0f733ec22e423f31d7ba620d60be19a83abef4781fd8643a69",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-go127-x509|2",
+      "sha256": "2022cebafbd0e6bd5b186d0bae3f9ea98c2e97f5b9db6e9ed18d55a2dca6e291",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-k8s-august-stable|1",
+      "sha256": "f1c20eddf058b68d581f309f64d6bdb0f95825ca92dc69ec9262a8e8368a7b7e",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-k8s-august-stable|2",
+      "sha256": "8ab2e07e358d1583521e0080d8f7409f4fa19fb8a002dc0edc7589699aa3eb64",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-python-315-final|1",
+      "sha256": "a6e67770a2ffdeddd4ca43a0c487e6c490b4f971aa0469fd516338baf89a0d83",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-python-315-final|2",
+      "sha256": "267933ce2f8053f8b64b7d5cd25cc4fcd5f453d02d1f647657559b2e1722a131",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-rfc3901-successor|1",
+      "sha256": "8077b8eb75444698aa931af0108d2e8f65760f1bb4be9e4b70f791c4be80b365",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-rfc3901-successor|2",
+      "sha256": "0af0c9b51f3f82f338152953a51978a0ea4637714e39cda13c1faee92d07a3e4",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-statcan-air-transport|1",
+      "sha256": "4ecb3354442d915b19f2d843e4f42a49bc2a95516d670491be3ad4d8ae88e704",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-statcan-air-transport|2",
+      "sha256": "5961a7f7af7361e91483d14a709e090e595111b8d2aa8562154cbc7b3f027fc4",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-who-malaria-peak-year|1",
+      "sha256": "c5edc6021cc760dff9047429f31bee8121abbb65415322c19c19130326f64434",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56r-who-malaria-peak-year|2",
+      "sha256": "e3e8c5898b8416228a50277a6c331d4f261bcb2e39718b3630ea014abe26ff43",
+      "returnedModelId": "claude-sonnet-5-6"
+    }
+  ],
+  "publishedAt": "2026-12-24T13:37:04.591Z"
+}
