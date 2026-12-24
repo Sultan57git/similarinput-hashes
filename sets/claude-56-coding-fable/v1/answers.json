@@ -1,0 +1,248 @@
+{
+  "set": "claude-56-coding-fable-v1",
+  "setSha256": "b4cd87c301a644696cf742ea13e367183b05f53d803a648823d0fd939f06b5b7",
+  "answersSha256": "e6b9d3999df204d9e334c1c13643f6b3b92183af6095d883f4baff351cdd4789",
+  "answers": [
+    {
+      "run": "anthropic/claude-fable-5-2@max|c56f-md-emphasis|1",
+      "sha256": "f382655389064434280158f25eac6787001dcaeb9218e71fdaaa45bf53ed0a7b",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2@max|c56f-md-emphasis|2",
+      "sha256": "f382655389064434280158f25eac6787001dcaeb9218e71fdaaa45bf53ed0a7b",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2@max|c56f-regex-engine|1",
+      "sha256": "ad8faeb8a00d167a78274dfa6ef9c8f9e5169a39c52669815bc75601acf6bf99",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2@max|c56f-regex-engine|2",
+      "sha256": "ad8faeb8a00d167a78274dfa6ef9c8f9e5169a39c52669815bc75601acf6bf99",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2@max|c56f-rrule|1",
+      "sha256": "ee90b18ddf6b36e1d79f8eaeeb4fb4e25084e7d8a856faf728bf5bb640bde511",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2@max|c56f-rrule|2",
+      "sha256": "b765ed5a371cc86970039c79c6a631a89a588ba05cdddcd49bd11b22b8a8947a",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2@max|c56f-semver-range|1",
+      "sha256": "9c79fcbfa4b97161187692c23d66ae6059e7e6013100632a915111d4580c1171",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2@max|c56f-semver-range|2",
+      "sha256": "9c79fcbfa4b97161187692c23d66ae6059e7e6013100632a915111d4580c1171",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2@max|c56f-sql-query|1",
+      "sha256": "e715fedc3ae544d5da872836d69c102ae69628e02f0a2c7e0069aa798b28a990",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2@max|c56f-sql-query|2",
+      "sha256": "1de5410136345f79b8fa3ef578370ba1ab6c8fe85113ba68a46545b3936003a0",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2@max|c56f-unified-diff|1",
+      "sha256": "58f014e3f592bb4656f1d4af6d28341edae80fe1fc78ccaca9066249b35c01bc",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2@max|c56f-unified-diff|2",
+      "sha256": "51b5a3d0782f2e52bda0b4197100aa89ab9ab586dab9c3b93bba689d1e77733c",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2|c56f-md-emphasis|1",
+      "sha256": "996e3c39e766aa53fcce7f3654d1eda570d9403ccbb265571f0f152d10eb9c27",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2|c56f-md-emphasis|2",
+      "sha256": "71ad232ff4d62315d92cd388f744cc120dff392be3bced5332d7500e6035ce5b",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2|c56f-regex-engine|1",
+      "sha256": "eda5286783d9277ab8b52c51eadeee5f8f22ff528dc72888bbbf87aecff0d424",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2|c56f-regex-engine|2",
+      "sha256": "2284b1bc8f9d9453ec209d610cfda39d069aa92f11b483cb36e3bebecc107041",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2|c56f-rrule|1",
+      "sha256": "ede436e7fe18f7ef5ec182266011dbdb06b2b3c1250a125d5b3e6e1e14772f92",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2|c56f-rrule|2",
+      "sha256": "70cdb6900f2b3666aa18c3e160061c93f46dd4ee99f72bb8e770f9392ab150b2",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2|c56f-semver-range|1",
+      "sha256": "2ac9c7151a046755445a6c679c90a306e81902528faea9a07156becde8c6fc79",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2|c56f-semver-range|2",
+      "sha256": "84ae33d2f2224f90e35d2f6081f521e3d6e1fa1526cfbccbe1e2fecf197bdf6b",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2|c56f-sql-query|1",
+      "sha256": "7075d7474dcb2657712a3c6300a1e903a167a93d42a9900b296204aea957af8b",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2|c56f-sql-query|2",
+      "sha256": "8a0ccf563e62a68355720e406daa879930114bb5663ab6e09560f72cad4c7302",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2|c56f-unified-diff|1",
+      "sha256": "1f51d7ee5df87dfb996d91883433fece07a1e903fba8e218db5974e84e305c80",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-fable-5-2|c56f-unified-diff|2",
+      "sha256": "ad08fd6506b69a85a0f005f36e4aaf139d7bc8df9e834235ed3a3debaa451dca",
+      "returnedModelId": "claude-fable-5-2"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6@max|c56f-md-emphasis|1",
+      "sha256": "021ec770ef5ade49ef63e91fc0e0a28861107afbc07c338dfa2b5481acb5a972",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6@max|c56f-md-emphasis|2",
+      "sha256": "736d6e4edac0cb944fa0a5ce0adc6458867fbac3485a984b1ba73151472eaa6e",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6@max|c56f-regex-engine|1",
+      "sha256": "607d4b9d693ab4e9d44686af5c1a3c0cd0bd81a9c948170a4bc226aa36e6c55a",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6@max|c56f-regex-engine|2",
+      "sha256": "9fe1586eaefdd6e223c9dc059b4d1fb5f124eeaacce3788b6374107d9a66b2df",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6@max|c56f-rrule|1",
+      "sha256": "67ea836c84a8b869ce4b7cbe2327c32e84f2dcf5c17e7d12222fae56c7f7c22b",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6@max|c56f-rrule|2",
+      "sha256": "d39e2061f6a489b4e20de2b5819cd0cddbb3b04a57508fb9d6bfd80f314c8e4e",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6@max|c56f-semver-range|1",
+      "sha256": "f5fb84bbda1893384d67579e3cec1f607dbe2f86c14ca45aed7dfa14b5f827cb",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6@max|c56f-semver-range|2",
+      "sha256": "ccacd0964b4ec56e3f22454b021b8386974da5d4cb6b489d9b6671959bb161a2",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6@max|c56f-sql-query|1",
+      "sha256": "31642400506bfc5c5d85b7e7f7fc300da627413fe6547486b7a95e770f23efbd",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6@max|c56f-sql-query|2",
+      "sha256": "31642400506bfc5c5d85b7e7f7fc300da627413fe6547486b7a95e770f23efbd",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6@max|c56f-unified-diff|1",
+      "sha256": "512834a0b47b6b2e0f9952b1b74a7963de8b0b42180677ac81a65358e3a49e89",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6@max|c56f-unified-diff|2",
+      "sha256": "bbd0b56802f0067c050e6f8d32f473dc352044d6d8b583243537767d9ab47967",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56f-md-emphasis|1",
+      "sha256": "5131b2bda52bd4338923a28532766e6b3c8d18c39b41dbcd755b6e91ab5c1ec0",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56f-md-emphasis|2",
+      "sha256": "eee6c581f77f6521d2b4f01c64b972092cfe39b9c57f34f1d849de7ab50e3bd7",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56f-regex-engine|1",
+      "sha256": "928961a4e5ee445824156fe6bfc69e9540c7f82b2f806f9a515773d961fd9405",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56f-regex-engine|2",
+      "sha256": "c00f596d2eb3787f74bcad481f3c0246bba317f9c84fe736aec4b192406424a9",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56f-rrule|1",
+      "sha256": "82ceaaa183619fc52c09dbd384746a26bd668292ab477a2428e46bfd9516f5f7",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56f-rrule|2",
+      "sha256": "035fe0065bbf1ec7ac51e265f507f7522016b9e59eab951f6a47047cea011f80",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56f-semver-range|1",
+      "sha256": "9686c31832bbdc86eafa7477d1d0614419298f8b4e5fef0d5479b8cca0e66cf2",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56f-semver-range|2",
+      "sha256": "4349687a489411a1376c854533f26cd276096154e2c3a1f23ffa504b1af240ea",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56f-sql-query|1",
+      "sha256": "349c6b87280129e5101dfdef3d94b65249428843ce9b79bd11c68fb6fc87f9a4",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56f-sql-query|2",
+      "sha256": "35ae96182e0c8b5a32025e56bcfa2fe6ea50f19468edfe62960db0ba94ffb8f9",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56f-unified-diff|1",
+      "sha256": "a20f7ced4859422d396cab1287d8d6a50d568ec77662328251bfeb321ccba91d",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56f-unified-diff|2",
+      "sha256": "20c4b39993b52255022cf2871c1b5450a0765d9fbdbfc21ee517209453de012b",
+      "returnedModelId": "claude-opus-5-6"
+    }
+  ],
+  "publishedAt": "2026-12-24T18:02:05.329Z"
+}
