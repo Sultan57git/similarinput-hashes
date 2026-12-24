@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-free-learning",
+  "version": 1,
+  "sha256": "773b893ed9b1921cdd1c973b80f2c906c0fc799b11057eab970f5dc29b879448",
+  "taskHashes": {
+    "c56l-two-test-bayes": "43b3a782f54611b2bcee3bb46c3d4db41f9df4a3433ecff10cdd8d813c4ccaf1",
+    "c56l-buffer-naoh": "13a8aaf7d6dac8af00bb9ad223f388c0d8ea036b910d22e2fe50b09c7abddca4",
+    "c56l-pk-fourth-dose": "16420e5d380fcdeaaac65c6f3612170e00e0168ceb59ff59bf9575bf29dbad15",
+    "c56l-carrier-update": "d912fd19b165dc1967240e0f9ae5a5b81f3b0c096e80b006a7343cd77c887ecd",
+    "c56l-loan-balance": "555f9da430c8b9691e60a499b9793219fa54d499bcecfb1994922e1a4ae995ea",
+    "c56l-cliff-projectile": "64aa4d1f29e64deac312090df8661a2e019e65db583f3517cb291d72872d5315",
+    "c56l-ci-upper": "3c18247e861473e36cff285974726c65efecda9107f4ec60daa9e63b6c1506ff",
+    "c56l-frustum-tank": "54823897b1895b498252559ae3872783fa483c64e48882ec2d78be8eb4629d3c"
+  },
+  "frozenAt": "2026-12-24T12:46:35.586Z",
+  "algorithm": "sha256(canonical-json)"
+}
