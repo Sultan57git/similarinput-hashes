@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-free-advice",
+  "version": 1,
+  "sha256": "5ab5226152f36d65d605279c70e0bc2ea0209a884f95aaa035f2cd1ef009485d",
+  "taskHashes": {
+    "c56a-roast-dinner-start": "01236a24c0ae0e5620422d01c621bb07de115c3f3a118e47d5e7e137305e5d29",
+    "c56a-lisbon-kathmandu": "0617be26c045c46f978012d2329b72d054ed3e170d0c17d8f2cab8ffa56255df",
+    "c56a-bedroom-paint-cost": "b2990a02137f7499a0bbee8a9624c3ae2c3ae1ba149975ec9731b1b41c405068",
+    "c56a-revision-finish-date": "1e0801d4bf55b621123572d330e8d2e7f9cf156afcc807f222249b5906db4592",
+    "c56a-two-bag-packing": "6893a0597b0703dc7d075c94ae883f1b05e226f398b4a9a76241a30d7f9a69be",
+    "c56a-flat-bills-split": "ec161d4d71150fd52197cff590656e2898b90e48001b7aaa3aed8413603173ba",
+    "c56a-laundry-day-finish": "c182d8afa921ab455079ab04bfbf1e4f1997266954cf5b749e1bc1eae9231b4d",
+    "c56a-transit-pass-plan": "571077a9b94f3f1c7414a60b55c56f527bf6c1aef5dbb73194190d127324faef"
+  },
+  "frozenAt": "2026-12-24T12:45:09.251Z",
+  "algorithm": "sha256(canonical-json)"
+}
