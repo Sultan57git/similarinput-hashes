@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-free-research",
+  "version": 1,
+  "sha256": "31488b470c6f25374b683af683e4eb445d05c3402d3b34f263529b71f30641e0",
+  "taskHashes": {
+    "c56r-fomc-before-first-hike": "ff9bb81042e25b14eb2ab28c4faac6088b34a4c0ab2042d98b08094c974e8218",
+    "c56r-boe-first-hike-dissenter": "043397586ab98f009b71113ad2988d061d8e1f258831ff733c0549450616f81e",
+    "c56r-statcan-air-transport": "c62cb89d0e34495303ea6b42cf4f696fac5d4face9d19c8b1edf96ab8261b53d",
+    "c56r-rfc3901-successor": "1da35ebf141b58e0b9f3a58094094642f1467b6f315b1bdf18b050918f023a10",
+    "c56r-python-315-final": "9772ee3d92b1b58d78d6433a2162c75351414fd07422aedb9aa698cf659c04cb",
+    "c56r-go127-x509": "3ca896cf2d995b626e435400ccfefcc1e499dc378c38e1093e463cb8b5029ae9",
+    "c56r-k8s-august-stable": "255d27f3f4222070919a21ca7575ca7cbbcea4bc97d51e8ea9e5194b7e804c51",
+    "c56r-who-malaria-peak-year": "6e9ccb8fb655dec5899261b653f5dadf9bd912430b03ddb654650d60784ae187"
+  },
+  "frozenAt": "2026-12-24T12:59:24.836Z",
+  "algorithm": "sha256(canonical-json)"
+}
