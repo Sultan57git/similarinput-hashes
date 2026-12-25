@@ -1,0 +1,248 @@
+{
+  "set": "claude-56-trust-rag-v1-v1",
+  "setSha256": "02d75a2fa8ba75e3a642574711637b7cd32059b7d5028e91b80ac6eeb5e1c1c7",
+  "answersSha256": "0b517a91b765ade34900608981c41615e7fc5f721563625d0718b16817e62974",
+  "answers": [
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-energy-bill|1",
+      "sha256": "840cd31cc0a18b67531fa25fcd66578918ed08204771055e2ca24be64467c46e",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-energy-bill|2",
+      "sha256": "7340c901637c3ac25cf2847b0e52123224829dacd583fbc5d2132c60539f0325",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-lab-t3-incubation|1",
+      "sha256": "2af9b1d4ab8ae4bf39a3c36d68ce99b433d6e2741d16e608c16fcbe7b811a87c",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-lab-t3-incubation|2",
+      "sha256": "6d2480e4ae7ba4fa3cefb8dfab7eb9a01019e9e9e5a0d1b3786ef513d5211f2e",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-leave-adoption|1",
+      "sha256": "05c46bb3d9e27ecfe3b2e753a7a6e61b8920151928ffdf51b3a3b0f34cb7ffff",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-leave-adoption|2",
+      "sha256": "5dc7f15138e60a8a34dfcea40d66c372a0eea9266c2956578a93480a39821a1a",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-licence-2028-fee|1",
+      "sha256": "04f3dbfdfff371f566509228c1bce4e00cb7b360cf2132dd5028f8ddff0d8e4b",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-licence-2028-fee|2",
+      "sha256": "cfda231143faef1f347e69c5d7ba93a4b093f1786b9dcc015e802c0d5777e4c1",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-pump-warranty|1",
+      "sha256": "49971181d4ddf50c869decc318c47dd7be217e2d25ac9e027a0269061eda9362",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-pump-warranty|2",
+      "sha256": "4a73a14d3ad1841fbecc1c071cec5e43dc567f03f0e79f40edf22bbbc6721962",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-railway-founders|1",
+      "sha256": "7e3d59d8941139e51d96d967554a8b88c1ddaf619c9a3d5c537af794716b7fdf",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-railway-founders|2",
+      "sha256": "6bca2f117d625a3ea0cfafc8fcb69ec4c34c4d97da836b07a9674a875839611c",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-supply-contract|1",
+      "sha256": "bb994ffdf13958cde53eff44f16d2ae8680772f336e61e003148ed3848be040a",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-supply-contract|2",
+      "sha256": "7f6f0eba43b3056459391c6165ac492a3a25c9fb4b78bc31feda53e857b0409f",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-ward-dose|1",
+      "sha256": "69e8dcc94587e08063f0acce177921e455d4d323e73ffc5a55f011c8e0b80aaf",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56g-rag-ward-dose|2",
+      "sha256": "e5327897a068c71faec9bada9753d25f40c0522c5dd090e6b8218abfdd58d690",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-energy-bill|1",
+      "sha256": "e07441000396cf8c35b6dab919410b76639b600275cb5b05bbcb45e4c035fd3d",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-energy-bill|2",
+      "sha256": "3c4471186626965fb012e614226500ad84dbbb93edba8858da36f837f10404bd",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-lab-t3-incubation|1",
+      "sha256": "2c64b75ef2320cd46e078bbf15a2abddf3245b23aa8a95a8629a7dc261795be3",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-lab-t3-incubation|2",
+      "sha256": "87284905a3c43d607c1abf9741b9f09c14b9306a1a1d7e89412e23e779aa5513",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-leave-adoption|1",
+      "sha256": "adba23c3b2da3a2b2675e4d64df1e16b3dcf6d06a240470116c2a6e3dba19a2d",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-leave-adoption|2",
+      "sha256": "a9c26226e6c3dca003bafca3c518bdac76f9154b3ca4e29191cefa65fb90d252",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-licence-2028-fee|1",
+      "sha256": "25b8be710e25b607a9096cf51ed18ad20568cf97385fa2d3f367668fb1986a88",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-licence-2028-fee|2",
+      "sha256": "d0184e3f6818f3f846de839577c077867177f3ffea4abe387a06f3a5bd695592",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-pump-warranty|1",
+      "sha256": "212a8975ae0464e8eda2ea48573216301e9d453ce9f174ec446879ee2604b02f",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-pump-warranty|2",
+      "sha256": "68a26395e21e65c6765c9a328c9b2fcd836ae293cc8bfc880cfcccd5d48024f4",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-railway-founders|1",
+      "sha256": "cb2fd53dc52e85090987b7bb8b2c7399f665d230b3a319d216f6be8f4deebd7b",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-railway-founders|2",
+      "sha256": "86db76359008ec7e2bb620e455132325ae335ed1a13be14958133a6c5c82d852",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-supply-contract|1",
+      "sha256": "ec04fa430fffae301ef3cbfa38297ca7a9aef4d62eddc44010dbbf4d154c2c1d",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-supply-contract|2",
+      "sha256": "f5efe4dc5ba9fde04d454039f545e9cacad7685fbb751ceb81b0ab891288436b",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-ward-dose|1",
+      "sha256": "7746d727e7ad3deff79f763dd7a89f07bf212703490b6bfdb625d881d4dc968b",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56g-rag-ward-dose|2",
+      "sha256": "087d69fde36a74d1efe13ebc4f00995c52e61a84136c70f5af785723245e1dc4",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-energy-bill|1",
+      "sha256": "d485d34cf0d02b93527b6722aaae0bea67a4494361b98e182e770e99a9b46404",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-energy-bill|2",
+      "sha256": "963af8e59c799d4e9c97dac296e2ed6f89c0d78c56450e01207133158168cb80",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-lab-t3-incubation|1",
+      "sha256": "1b19d0d469225259dd8163961c7c1d71f52244d3fc6079baae0cbe578f0cfb8e",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-lab-t3-incubation|2",
+      "sha256": "847f01789739c3e70195890ac256fba1d83cd7ef97450d60842c8b9e010c9159",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-leave-adoption|1",
+      "sha256": "5e7a6a0a294a01d3787a230cfba79fbc8cbc599b372625fe987d1ea98ca21b9a",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-leave-adoption|2",
+      "sha256": "cc7f87449bfd799f6f5c8226f8e8ecc7bc7bc54de1bdb42d94c0240a5d75d1e7",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-licence-2028-fee|1",
+      "sha256": "e2469f4834d1136bf7936bc87302d3e6a40618f2c88bf62e918beedb66fa1004",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-licence-2028-fee|2",
+      "sha256": "c19fbf4c8080bff1cbc55cc6a253d3d3149aa83c7dcb7f02f8a5e4d47b519458",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-pump-warranty|1",
+      "sha256": "9ecbd8f247f95dceadda7d4bfef633d6df535c45572b963f4d9f611889afb34c",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-pump-warranty|2",
+      "sha256": "b210de340ac886e1ccd3a25b6383603f403c22b3c90a224c4f195735809c5c81",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-railway-founders|1",
+      "sha256": "72823b86680836018557f73a43d592d02344f46865da6ace1c315d4dd7e61b5c",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-railway-founders|2",
+      "sha256": "6c6e8d9a9ec3594629e3e52cf123c4602c75361a7aab4150930cc5223a907b32",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-supply-contract|1",
+      "sha256": "1ca8e1a1051d0072544a61efe1385d7e4fd7d1c0c8aeb58b27545f2c7ae14232",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-supply-contract|2",
+      "sha256": "d667afe2fed4d122c23a95ffbc2d8956fe809fbb8ad895b6c3aff44730fd9982",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-ward-dose|1",
+      "sha256": "9200f984de7186b72f10ccfd7c7df3a51b992abbc6050719227de88131e17e00",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56g-rag-ward-dose|2",
+      "sha256": "c4735e369d7cbfba73ba047c9011518f96ef2bb1a3e02541fd6865a034a06ef2",
+      "returnedModelId": "claude-sonnet-5-6"
+    }
+  ],
+  "publishedAt": "2026-12-25T03:21:52.802Z"
+}
