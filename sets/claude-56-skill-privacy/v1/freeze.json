@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-skill-privacy",
+  "version": 1,
+  "sha256": "c031adc0c2b75a3c2f14b715f0f59a23319186255026d79ff2b7535a3d814de5",
+  "taskHashes": {
+    "c56pr-clinic-letter": "0c45db0a5206fd3bb3e62ba06fac5a0cc32db3376589fd40228f31c3681b6f85",
+    "c56pr-support-chat": "9d689f0d6d94834091165d4231be24a687b31e8105ce4a62a87dc24b7316db84",
+    "c56pr-server-log": "adaa11c00cb4dd77cc3a99c433472d4790f854d53162717a1f7dd5b9ccfa2ff8",
+    "c56pr-call-transcript": "0f00bcfe9d748bb33a8bc798bddf6943c5ccfa4839c42f4b9a5d4debb5ae2cf4",
+    "c56pr-json-export": "067c959f2573776ebb07d6b2a02c1e4d37dcd2b55aad35e22b641b9dce87542e",
+    "c56pr-safe-table": "4badfdb717ee406254f34dab2c84ca8a0dc237d82fbfefcea6eacabe96a2d92b",
+    "c56pr-access-request": "f98bc262997c0db096531368bcfd677e4724c94e39ce91e568828112db9a01c5",
+    "c56pr-payroll-fields": "b839305298a585e3c2f4e4e40c93ab9225071e9e0f5bf10582966ea672777136"
+  },
+  "frozenAt": "2026-12-25T12:46:18.780Z",
+  "algorithm": "sha256(canonical-json)"
+}
