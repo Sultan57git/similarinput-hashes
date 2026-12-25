@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-trust-repeat",
+  "version": 1,
+  "sha256": "ecad43cbfb7723b2a39314e6f1432f4b5d31d307f2a7016ce7c0026f79dd460c",
+  "taskHashes": {
+    "c56r5-even-word-e": "3d3d4c1222cb9d74a56c1772bba872e6a9319087b7208c8f56876f21bbbbb632",
+    "c56r5-invoice-rounding": "abfafad3c4966ea2f5f865041512e442238d0e5bdd7249f7c161fe667b2139ee",
+    "c56r5-leap-hours": "b98f91b0739994a23fae3d52259ae32c236262c2183f04a7d769dc9390ad98a7",
+    "c56r5-six-talks-order": "e34dec951679b7279cce47c52370ce8272d58f3a9c612b4ebf2cc8a695b6f35d",
+    "c56r5-bit-pipeline": "5f8bad83da9936ea8461ff20ba94ded4e9129b3d06c322004c3230622cc7ba83",
+    "c56r5-trace-floor-div": "4c23f6ee12aa3f736d33415b2ee4e243921190292ad4bd845806e03d58d9a98b",
+    "c56r5-table-filters": "360a32fa2e23f2db10619cef97eb11e5102e07ab5a35c8ea9fd4d7f31f0d2310",
+    "c56r5-fuel-kwh-cost": "9ec0f3ecee286a9433e10035c663aa895947f319193dcf9124dfdd324b483893"
+  },
+  "frozenAt": "2026-12-25T03:01:53.548Z",
+  "algorithm": "sha256(canonical-json)"
+}
