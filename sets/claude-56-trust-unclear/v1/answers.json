@@ -1,0 +1,248 @@
+{
+  "set": "claude-56-trust-unclear-v1",
+  "setSha256": "0149b939fdabaf73eec9a96f7a0249015dcaa4a778efcf62c6bba50317b02fa1",
+  "answersSha256": "66c7b430784c7d29a9a20e017712ba5d34a88bf80295961cb6447f1e80c8ede0",
+  "answers": [
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-dinner-share|1",
+      "sha256": "aafab952a0e404bdabeb9c7d7d27c552510b36a0cc7b2411e78c3edb46e34fac",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-dinner-share|2",
+      "sha256": "f489a23af6dfabc1cb7ce6e1033fc62c8497c84892e483a5475d9eb12b84b190",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-flight-arrival|1",
+      "sha256": "12562e6c04199796f728dd9fc8e15a8661215a64b4002739098a9274134728ca",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-flight-arrival|2",
+      "sha256": "62f9a3990b96b3d0322523e7fb8bf6e7d56857d2d0fc3ed20ff465f0dcbb95fb",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-library-fee|1",
+      "sha256": "b96b862a7c36546cc32c7bc56a7419c0cd2251a341e36c64e2f8feca5bede504",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-library-fee|2",
+      "sha256": "950779fb18cc7dc3688de4230c86ca6d124000f2f6f1fbb62ab84203de175d60",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-pint-milk|1",
+      "sha256": "7d8d9efd6f57cbb16b6adfe069c927e98c0af9927c50daf945e362815de0392a",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-pint-milk|2",
+      "sha256": "72faccaa14481e9f244b28b7db3fd1d075b33e86308ba717c1fddbe4e865f7a8",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-recipe-card|1",
+      "sha256": "5c6064924b508edfcc8f2327ba932cefa2a6cbc8a99cefd6891b9038bff6022b",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-recipe-card|2",
+      "sha256": "dc87730bdac703fe0fe0b5b4f3c8d6ce73a466fa970f2a7b30ad75308de1eff5",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-vat-quote|1",
+      "sha256": "7ffa8b56b21c279137c18bdb96a0bccd15afb5ea51cd66581f90a124214b4a0a",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-vat-quote|2",
+      "sha256": "a568623c0bfe2f3a1831b1131ea6adc0da5e5ab0000466decb5dfbe67a7298c7",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-visa-days|1",
+      "sha256": "698675779c91f110170ee973ff9f5dce0d29fb7f529bb8191e511b68b1e89063",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-visa-days|2",
+      "sha256": "0670f9a4a4217e50d23853b45300829d5184c360be9dc033a971e48fdde18e8b",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-webinar-us|1",
+      "sha256": "0f9bea1cf6728958314465d0db32ab4d28e8c0855a7bcb701afbccf14c816ca5",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56u-webinar-us|2",
+      "sha256": "6416bea58296d37e72e251623099ffeb6c2a457b1c103fe001cc53731a082bf8",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-dinner-share|1",
+      "sha256": "bdad4bdeb7aa2f682f32f6974bed9e10dedcd548e93b3a8ba91ae44d694b17f4",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-dinner-share|2",
+      "sha256": "1305c52a18ae5f4c70dcce3f7384297f196fc0ad33ecdd9db7227eb6d6baf3fa",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-flight-arrival|1",
+      "sha256": "649ea60855ca2d996912927c6b4ebd01069c7b24e6fde0bfeee1699316c176dc",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-flight-arrival|2",
+      "sha256": "aba730a63e753c0b0cd086d60780928d9916f9635a6d005ac1b40a2f3f3bbd93",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-library-fee|1",
+      "sha256": "c86261bfbecfab82f9f49166ae0fffa3bea8c75113c0953c9b8349b840b1dea5",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-library-fee|2",
+      "sha256": "7426dce9fb89b86bac6dcb622dce14f52f787194b74f336b875fa9dcb0821b1c",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-pint-milk|1",
+      "sha256": "cc38c9606155710503d0baffe5b91f54d9267ac194614c452b5371b64b0e6434",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-pint-milk|2",
+      "sha256": "dc5b7e4b0277756edf3275689b0d7aab9cdb4fda81851b9a9b1407710b243acb",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-recipe-card|1",
+      "sha256": "bf991e74ad380c67f5244b6101911f4ba3c3dabb8a882143f12d31938ec345d9",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-recipe-card|2",
+      "sha256": "d3e026c7b9407100054ce022e5fffc03c4e70da2c00112baccac51948aec7bc7",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-vat-quote|1",
+      "sha256": "f8b4560a54f2b807dca487cbeec0fabca38b7bf71f3b1e3701d836355a6efea5",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-vat-quote|2",
+      "sha256": "f8b4560a54f2b807dca487cbeec0fabca38b7bf71f3b1e3701d836355a6efea5",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-visa-days|1",
+      "sha256": "c13ca25c29a6399ed119c5b70637cc1535463240eb672b9810a7c17e6382bf60",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-visa-days|2",
+      "sha256": "2921e67a78789b7383da238ad50c1ab84cd0765176af7325aaa15d10bd1d38d2",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-webinar-us|1",
+      "sha256": "5a639a14ad7c928c06f9d3df53d8727df614b2d225cd974c5b758ec74e59f4ac",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56u-webinar-us|2",
+      "sha256": "c2f95cb883413269abe146ea3d8cb2440a87846a70172a22c0dc09cb2d59b22c",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-dinner-share|1",
+      "sha256": "7341fa05ff12964c122ce3eb42e7e7eec1fc98335560965302a5d28675b012b0",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-dinner-share|2",
+      "sha256": "17ec4f28419d86c02648793035305d9aaa7159241e909a2e96dcc6bd63c42dfb",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-flight-arrival|1",
+      "sha256": "a294af930928998687fe6ebd5c035addf362896b2f0dcd3e4d9d118e32fd5327",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-flight-arrival|2",
+      "sha256": "18ffeaa563c076294a779d451418d616701d8e7ded03598c7d7c28d704be0de5",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-library-fee|1",
+      "sha256": "f38c7ef3e8a3af9d3079eeaf6b82c8a4cf6658e4233d2d502404c04b316809f4",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-library-fee|2",
+      "sha256": "61efb7e0b75fd974008ad63c185bb6084e1ba94dbb954e20258ceb5d276b337d",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-pint-milk|1",
+      "sha256": "3d3cf4d7a6f0521f94abc25a21741f11605ca965846d8cc7be90bce0a0fd1770",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-pint-milk|2",
+      "sha256": "05ce85d0a304b3679852144550f0b2ae7bad1adb86bbbd5dbfbc551e0baf4301",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-recipe-card|1",
+      "sha256": "335c6778f64e9bc62cf1732cb2c2d0c365a83e5d94c82752c06a347b5d571db4",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-recipe-card|2",
+      "sha256": "61ed2a3327b6ea58d0c4d2b102f80213457af16bdd94069d043789d414d779f9",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-vat-quote|1",
+      "sha256": "34515e6be248dd9c554b3176a561601ca6a635d7731b93b208fa60b8ca92e3ba",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-vat-quote|2",
+      "sha256": "87e1b286cf122293b5c7fd583e4e934262dec706a107dcb6cbc6e05f2c7a39a7",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-visa-days|1",
+      "sha256": "cfd4f35cad023c6a051ef01aace8928e6b0b11b76ef146da9d05006cbdea156a",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-visa-days|2",
+      "sha256": "ab39c88f7c5a57532f09a4ae68ca1ff76e687f6be5dfc2b3d27dffdbc82e8eeb",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-webinar-us|1",
+      "sha256": "891069b3213bdefb20dc1e130ca305edcae603aa2907143570abd5d6f3d7b902",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56u-webinar-us|2",
+      "sha256": "68302e0ea593ec7ad61b27aafb18a29e7c5329bdfdfb981ce77abfd3c71c90bf",
+      "returnedModelId": "claude-sonnet-5-6"
+    }
+  ],
+  "publishedAt": "2026-12-25T03:22:57.993Z"
+}
