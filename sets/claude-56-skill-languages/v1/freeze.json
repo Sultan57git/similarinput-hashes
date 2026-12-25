@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-skill-languages",
+  "version": 1,
+  "sha256": "1210d8be80a4207e49d32298fdc127307d7af47bccf56179788b79f103ce1da8",
+  "taskHashes": {
+    "c56la-bn-egg-stall": "132c8daa8e7e844d87fe7707a584b4b2aa3fd3517fe50807c400d3f62f51bdc5",
+    "c56la-bn-cousins": "701a785e00704f9db22eaf2ede80ee174558c6db84f4dd5c939b034ea18ced35",
+    "c56la-bn-wedding-date": "b2ae64ef35c6372714241cd1523063501599fe3e3465dee229ca3c2eceea78d1",
+    "c56la-es-plazo": "5973e931ed7e8ca47c5ba70c9577a085224fc340bba2ecd25a237c46acf9c534",
+    "c56la-hi-samiti": "5631cdef3dc767a4890e9b9b764aae51f34a9d4ab9debc5b645659f11372bcd2",
+    "c56la-ar-warehouse": "97ca2b203abd738ce5f77eae2e61463bbc075153b50baa844f8de5b8396fe0f3",
+    "c56la-id-jam": "b0490a597338af7c673022e9e7a9bd37d1e3d5e502102fc27cb710133be13dc9",
+    "c56la-fr-randonnee": "0d5cb373813143ce322a9122069f37904a68008beb09bfbe876409c79af61641"
+  },
+  "frozenAt": "2026-12-25T12:45:09.194Z",
+  "algorithm": "sha256(canonical-json)"
+}
