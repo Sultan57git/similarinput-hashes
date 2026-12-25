@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-skill-sql-regex",
+  "version": 1,
+  "sha256": "5c80eb2dc2391834e7417673029d7ba6f4900873f1c491fd94a138c2a714833b",
+  "taskHashes": {
+    "c56sr-gym-streaks": "bbcb346cb8ea27c36e56db8534fc6b867cd464bdd90cfd6717c2f45e8d70733a",
+    "c56sr-room-occupancy": "6814e85a6459384a5b0b9603934500a029c488970fe604a4c65f100d0406610b",
+    "c56sr-assembly-cost": "4a327c8351f68b90ee821868ee22ff05c74dc5b5d3416a911d202aee34c68f3a",
+    "c56sr-top-customers": "5357bf30a4c22836d5ef461c5db2d39b823cef611fb520c9ca13fb1b8c8698eb",
+    "c56sr-delivery-median": "111edad810d37816664a1be58e51da0c3a5c3dde34c8deca3c1d310d851ff1f6",
+    "c56sr-shift-regex": "e8f9c6c5c66203d2609fe99f1e0d5f5231bf7b568f2c342734cfedd646b044a1",
+    "c56sr-csv-line-regex": "a38deaca556d6966498d76a60c98037333ffd528583a0846f3c87687676d7785",
+    "c56sr-rupee-amounts-regex": "9687e5f68d870dc4cd4416d51ea98534d039b2a449b1d690d2b8d6f365ab7860"
+  },
+  "frozenAt": "2026-12-25T12:45:43.510Z",
+  "algorithm": "sha256(canonical-json)"
+}
