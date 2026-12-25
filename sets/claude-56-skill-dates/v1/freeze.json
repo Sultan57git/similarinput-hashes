@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-skill-dates",
+  "version": 1,
+  "sha256": "e9428551ef4586a2ed38717c758086930f0d32c500cc0f35063998a32b33e442",
+  "taskHashes": {
+    "c56dt-weekday-2100": "165132f0d04200e9bca6df5a0d0224185a96f83f9b00c6e12d142689f30e5600",
+    "c56dt-five-saturdays": "751b81569298d5dee781374f435f6b55fea7655f3d0d757e74b4a076c7b3fbfe",
+    "c56dt-closed-days-payment": "7734197126be28e4fbde342620fa2c0e2e443cad20ec0d284492b0cae9bce821",
+    "c56dt-meeting-dst": "c595d18fdcd3a7b87c7982a960c5eb9d81c779e2325feb065ec653a8a1c83bc7",
+    "c56dt-week-labels": "c01e0ba07f523d2a375d7aae30f956a8350e84d7dae1530520b128eb92ebad2b",
+    "c56dt-notice-leap": "217ab8c87450add8a2fda5320409a4973ba3bb039d81efcd0eb5f15ebc75ea07",
+    "c56dt-ten-day-mondays": "9c5ac2256a22a01772ec3fe20c52d218fefb9cb45908cc63a59ed7d1d6ed719b",
+    "c56dt-payroll-feb": "eb1ceb39530f5e9c1daad22dfcdbce69f1ca13ef5a4fd12d7b2d0e41fa58772a"
+  },
+  "frozenAt": "2026-12-25T03:59:43.770Z",
+  "algorithm": "sha256(canonical-json)"
+}
