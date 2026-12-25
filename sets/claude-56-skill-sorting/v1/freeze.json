@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-skill-sorting",
+  "version": 1,
+  "sha256": "78453ff5caa97f091679fb13affcf648a325f8e63deb4afed80cd449ff033a10",
+  "taskHashes": {
+    "c56ce-support-queues": "9cf0a2d22a8d616d173f70744822b99611b4b985315b3bea3d24cd6cee43a8ff",
+    "c56ce-expense-claims": "7302cec374b616d3c24e7e48996cc0a6a0f26152b94a4b6f6e505a36d6d89202",
+    "c56ce-plant-forum": "a373d69ad4178f279f43e49e41fbf873fde0ad0d5b56cdfaf6f0c9b43fc41692",
+    "c56ce-parcel-counter": "297b07d69b1cb53706b0bbf54a835c5b593f7a6265d16d0567533023bf418f1a",
+    "c56ce-it-triage": "6eda428c07f97953180823dd3491465281362c141c0fdc42ed765ffa699fb9d6",
+    "c56ce-library-shelves": "f6b485429866b8a55e47797cfb87b75cc555d8237e7014ae4f6e325afc79ff75",
+    "c56ce-lab-samples": "a18193611eae9c869d919615b9b94154ee9b110156433fa0ff80f969072da859",
+    "c56ce-headlines-json": "cbb937f23c758e31026b18182ef7c77949df5bcee8aa6b2fbc886398b2866fff"
+  },
+  "frozenAt": "2026-12-25T12:47:37.576Z",
+  "algorithm": "sha256(canonical-json)"
+}
