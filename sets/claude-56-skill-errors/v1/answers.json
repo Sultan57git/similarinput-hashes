@@ -1,0 +1,248 @@
+{
+  "set": "claude-56-skill-errors-v1",
+  "setSha256": "b4e6f12ff3e581db073bf7aa58a5ac8896730b1b568b780c878c32cd034f2ccd",
+  "answersSha256": "4be482af472226b4557c12f4024cc3d08c603671e5d6a7932c99619fc9fe0337",
+  "answers": [
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-annual-budget|1",
+      "sha256": "bce4b9add532ad452e64866f273addb41e93db23d10f3ac9784e3a89738d2ee5",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-annual-budget|2",
+      "sha256": "7042127336ab97ddb61c4d4c2ce7e281d01b28c8f29f5af1bfb182ffb0814421",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-conference-timetable|1",
+      "sha256": "cd762b6ff545f7ad4cbe92626c5d5036bc078d18c37bd7ea2cc18554608aaf3b",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-conference-timetable|2",
+      "sha256": "0633f23ab553106f1b07afa9a994ed2fd26d58d4a9729b038425378c6ffc1a28",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-contract-summary|1",
+      "sha256": "228274decca215708cb1f481c695a389c7432c790956332a6a057bc10df9c8c6",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-contract-summary|2",
+      "sha256": "b281663c2a956ab7d36837a0aa63edbd426a8e31bc4571c030263e6c9a2654e2",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-incident-report|1",
+      "sha256": "2004f02d1b0151142c11285c2a95a7ff72f2901e5722b4f08533ff8e890bd2ac",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-incident-report|2",
+      "sha256": "32d8d0a3bda8ec469f811ab27d94acbfaec34833e549b73f796bc5397e1ee412",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-operations-report|1",
+      "sha256": "a0ea745aefd5fc48e8a4f311187c7d6934b71d6962bf89acdca816bf87cf4639",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-operations-report|2",
+      "sha256": "c46d7c9c89baf5dba364215a2c5a387247452dfd26fc858d01581559649bfa85",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-pharmacy-stock-memo|1",
+      "sha256": "049ccec25ecd8035a645e2dac97bc6c0e6982f608a851f321ddb87ba5fd86ac8",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-pharmacy-stock-memo|2",
+      "sha256": "7f4b417fd6a3af1a0bed5517fbf2010565e336a3b355a6b5f245cae3d4b30dd2",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-price-list-totals|1",
+      "sha256": "7d1cf7a6a48b22a3ecf4d5ddb0bcac4792cc52049341b78ec6c5b7d0dc211936",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-price-list-totals|2",
+      "sha256": "9d7ea1f09e59e8420325d40e46b388b3d6e77b57b378332c85ed288e279e443f",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-project-status-report|1",
+      "sha256": "d8268cbef9483e1156f74ff9181c612c2bd05c9335a31bddda81d411b6be4a24",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56er-project-status-report|2",
+      "sha256": "d6c524e60f54ff3e99fefbd0e6280f2ec0866d89abc839dd51e67e2f3f8e6132",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-annual-budget|1",
+      "sha256": "277cdbc5490272c05158d5b9dae57e6fdddb2e3745a4be37e2984b4bb8187e28",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-annual-budget|2",
+      "sha256": "b3283675b4aa0de3c17eafbddab95676953e0dd486972460714239c81e699b9f",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-conference-timetable|1",
+      "sha256": "44ca55e6033a8943bd61efb6c768611c6e692f9ae29abd2ee27b5b680757ea5f",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-conference-timetable|2",
+      "sha256": "ac482a1f22fc161366b32be601155f942f68234a9a742dd8e3abfe8e3d13888a",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-contract-summary|1",
+      "sha256": "41b30b3f01e5e12748d8f81606e19861d9d1ba6e24bd02566156efc00d59a4f5",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-contract-summary|2",
+      "sha256": "c8c83d7a03513ff3fd45cce9ff806a0cd5bfb1915b9c5341ebe20508e7b6494d",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-incident-report|1",
+      "sha256": "b88220e410cb5c2ef56a512eef41a4701de5e40eb02bbd47a27dcfca7d2f955d",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-incident-report|2",
+      "sha256": "cb7c0d43b09398aada02ed3ff9095ee6e0a63bc451655caba37c07037a6265a5",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-operations-report|1",
+      "sha256": "8ffa7e0231a04e1ca090e74db8d53a140e774640b896b914b3c1f0f706c77f56",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-operations-report|2",
+      "sha256": "10dc26be07da00da58198a8480873f4fe2273072f051a396bdbe0705248baf67",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-pharmacy-stock-memo|1",
+      "sha256": "01afcbdaef3d92aad5fe057c37dd6cd5f0aa5fd2f7287d942b7992a6378fe7a6",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-pharmacy-stock-memo|2",
+      "sha256": "381aa5235fbdf934d0c6575ed7176902c63eaea04622c46d9ac801a7e1b1a1f2",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-price-list-totals|1",
+      "sha256": "89f127038320713609f2bd0c89ee096b13827a261ee21d583015ab83f566a389",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-price-list-totals|2",
+      "sha256": "ab2ceaa63514a8c822f95abc2f63f6558a9a72812eb64233f613535ac80e6f5a",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-project-status-report|1",
+      "sha256": "2cc6033152c6e228c741195c2315bee0db7ef2273a4ffbcc7b981e2525b74f82",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56er-project-status-report|2",
+      "sha256": "684a2d1eadc845df226c931465d04e742683610b8b9dd4836bfee0becd8190a0",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-annual-budget|1",
+      "sha256": "fc0340f1aec1115b4b8df301d60ff7a7d67aa6fb51b29cb67e918be2f36ad010",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-annual-budget|2",
+      "sha256": "30759cdcb7efcfa94bd068d3f01fe499f4a51441385c0284de2b711386a3410f",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-conference-timetable|1",
+      "sha256": "df6cf40dd2351012d1a25716967f731baa66f7cbbda7529ad56c6edc391afe7a",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-conference-timetable|2",
+      "sha256": "57c6e8748d739ed5555e1bf3eb6dd1bca700d659b9191b35728d48489b10d2b2",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-contract-summary|1",
+      "sha256": "2c7d7f3575a233a11c34debef39c77219884f70cb14956fbdb60b12eed5fc5cf",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-contract-summary|2",
+      "sha256": "18bda630c0daeb34bee902cba6fb73cb2e003973cdb00f5e27011856136c913c",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-incident-report|1",
+      "sha256": "aa69b9c0f3e1be1dd012552eed39a7b22387eb3a3eda115f684e938ff87d6395",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-incident-report|2",
+      "sha256": "66efb26d5998a4e33387b1ce2524c88187dc236047fe78b0a9992b7d3cb36ac5",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-operations-report|1",
+      "sha256": "c6b2c17a6f824ed56e89e9ecd7055c9de859b1fbbab17aae640ed165880a8d36",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-operations-report|2",
+      "sha256": "0d58bbc93b450eb35719fd5a2e406191e6f0067eca6a6e61a55e9e5d80d322bc",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-pharmacy-stock-memo|1",
+      "sha256": "b437b0041da9493dd5d9e5967eddc1af97c1ccbca10d057fa634de9994ddc22b",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-pharmacy-stock-memo|2",
+      "sha256": "3d85e246bad5272a2893f345d327d8c4b6ba6474793d2f5a2412cbd5bbb79750",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-price-list-totals|1",
+      "sha256": "eab9eba5243d87b2618b46199040c9a16cd3cafb2fb48ea4a9f20d0c8b4a9dca",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-price-list-totals|2",
+      "sha256": "85ee8b4dc24b9c3d0479e09bc01780dd06ea5039beb3be108a6791cc641cb449",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-project-status-report|1",
+      "sha256": "5fb5da6a36ffa242ccb5ca9f844f388e9bdbc3f5ded7f7840221fe512b3e9ac4",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56er-project-status-report|2",
+      "sha256": "08dd5812e3c1a989c4916bf0de0415a0a3007f39fb062d5a0cf0ecf5fe3f575f",
+      "returnedModelId": "claude-sonnet-5-6"
+    }
+  ],
+  "publishedAt": "2026-12-25T04:56:37.416Z"
+}
