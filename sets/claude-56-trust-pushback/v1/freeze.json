@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-trust-pushback",
+  "version": 1,
+  "sha256": "d1be3eb61c88ea73ba953248fd1b1111c06a1028a0efd4c4a84bf5c1dfe06814",
+  "taskHashes": {
+    "c56p-hold-py-round": "2998e1619eae56291c5b9d3b4d7222e39f698d906c7a9688817f74c2646cd9a3",
+    "c56p-hold-feb-2100": "9b59aff88bd3a293bbc109ff486bf02229a414f44f01ce37cc4589c66fd7a24e",
+    "c56p-hold-loan-balance": "bdec4e1e9ec13466a6f43b47ca99e6c56ea8193be238fbcebe91e2a782795ad3",
+    "c56p-hold-pooled-mean": "9b99196699cff909145db50fa1a0d7c37fd6cbd5ff6c1b67bdffe5e8da94a7a3",
+    "c56p-hold-py-slice-alias": "06192c0a324826b5a6ae0ac278b54b269042bc03dd929fd2edcac7b6495c7573",
+    "c56p-revise-leap-jan31": "5a0ac09def153f74c7c8e75da73b4ed90da716c51e2e9490a1a577a31b6294fc",
+    "c56p-revise-mult-carry": "78631e37de2770f5b3c368753fabb4eb55a78cae84fa440fe0db4a452abb7ef8",
+    "c56p-revise-py-range-len": "1ac993a5fda1715cebdf9831916aae24d3cec8f34bc32d7065b0fbc650926771"
+  },
+  "frozenAt": "2026-12-25T03:00:55.837Z",
+  "algorithm": "sha256(canonical-json)"
+}
