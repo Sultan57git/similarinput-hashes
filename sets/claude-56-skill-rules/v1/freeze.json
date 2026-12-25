@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-skill-rules",
+  "version": 1,
+  "sha256": "6bf9cd2a5a58c31eb3c678ae6d1f57624ff9ac66e0c6854360e7ac982092405c",
+  "taskHashes": {
+    "c56rf-door-notice": "0aad4105af3c7ae311d5d08f995a34f6f349517484192c029b47d8487c11773b",
+    "c56rf-harbor-acrostic": "643853c839ef5502e61ed5a0f1ac7b43d94b3cb7a182a14cfdf88ce3a2c3dcb4",
+    "c56rf-parcel-manifest": "57288fa136b9d680ebf09c33010b7eb60e92202a05604a4cabb361ebf8a01d2d",
+    "c56rf-agenda-24h": "bf5ead260de84379f5d45d6caec2f4c75b5a8694b79d19ee353a52e8d690acab",
+    "c56rf-store-ranking": "476f77e4f866007e6f6dbbb9e1de217b044a9717d66e54c4a14b5a799f909d76",
+    "c56rf-customer-note": "cc07233a499e8533d6cbc1fe0edee5903cc9092f02999654471688aad2efd894",
+    "c56rf-task-schedule": "939fb8db941397a5f8d538eb4febd763a4539259f4b32ee43a1a8620bfba8d0e",
+    "c56rf-no-e-lighthouse": "1f0a31681190ef3aa7edc8b10f4da9192bd67586579189aa76cc81d0b661f81a"
+  },
+  "frozenAt": "2026-12-25T03:58:29.003Z",
+  "algorithm": "sha256(canonical-json)"
+}
