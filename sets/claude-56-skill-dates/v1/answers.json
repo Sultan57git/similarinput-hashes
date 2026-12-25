@@ -1,0 +1,248 @@
+{
+  "set": "claude-56-skill-dates-v1",
+  "setSha256": "e9428551ef4586a2ed38717c758086930f0d32c500cc0f35063998a32b33e442",
+  "answersSha256": "ad0178068754125dcc2d4df5a7d597879d6003668ec792eeea8daec1ea9384b4",
+  "answers": [
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-closed-days-payment|1",
+      "sha256": "36bcd8c6b25c6a57eb1d8a32ef2dd66672a4ed2eb8ef8fd4e5a2f454a7ebab8e",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-closed-days-payment|2",
+      "sha256": "a26be9cfcd3d6637b0e137653bceb490870effc2e52b93df65dc3f872331c8b2",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-five-saturdays|1",
+      "sha256": "1ddac1960196b58f3a013508c6ca37996ea34b526381adaaab0ad2684fec491d",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-five-saturdays|2",
+      "sha256": "987be935b8e4bb939d9ab8a16e788ea2c249a10a735274e603acc318cf4e5284",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-meeting-dst|1",
+      "sha256": "4354aed15fdb91c9ac7df814129818330bdb79bb90e9d6b64b708f83d020da6c",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-meeting-dst|2",
+      "sha256": "234e2bdc581fb32913656df3cbafcb1fce92ffe7909de17853906bf61108daf8",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-notice-leap|1",
+      "sha256": "9387ab22c03f1c7c1c20bb8f70a4f86d1830846617391f0b3a4723548b537fb5",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-notice-leap|2",
+      "sha256": "833d13a74b32eecb6f26f15ee3709b0e42f36cbd3ca9205fed74aae11b9e8eef",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-payroll-feb|1",
+      "sha256": "b93618aeb10f1c0881b4c94017fe574571d7d48d88d3cca4c096c91d03dbf064",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-payroll-feb|2",
+      "sha256": "6b984f1d5e65444d62d3c26a6f03418c70ac3110e02096e54c0a4c11635f9286",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-ten-day-mondays|1",
+      "sha256": "5b1ebec527146cef0eec8041923e019a919c371144d3a4d7e130421c5da3dcb0",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-ten-day-mondays|2",
+      "sha256": "9f6da077c9184781b327776fee71772b6c0a46c6198a8167ef38e074c2f19664",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-week-labels|1",
+      "sha256": "93c17a00958434cbc72d1c452ea09c904d4e37dd79d2fa735c0b9e8780f0e4b4",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-week-labels|2",
+      "sha256": "6dd30114b508905f329d0467b4db7cb70473de3be02bff5dbe5b9729216ddf57",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-weekday-2100|1",
+      "sha256": "2c9c475306b84e6757ff4ef9b08306e22cd0f1f94949b9a16fb406493cd69442",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56dt-weekday-2100|2",
+      "sha256": "8642762f3c63620e3fe12817c6631a60d4d824d18b4bb5633cc7099962fc901c",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-closed-days-payment|1",
+      "sha256": "f52c44991117bb2bbf2a3647a7ed34e6053afa44d906cd94881487e5e25788cf",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-closed-days-payment|2",
+      "sha256": "6d9db73b7ad9d8782608eac806336901b302b010c3e9acf0ca55183157edf89a",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-five-saturdays|1",
+      "sha256": "a78d5027c2920f39e406539b715807abfcd31df6570573f86fa323105db2b571",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-five-saturdays|2",
+      "sha256": "07f2d1c953c186e4731c5b997aaafc829e9760a85800cfa5dab1e54c43255fb8",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-meeting-dst|1",
+      "sha256": "4b0809ea691183cdbcdf118de05aa0ff196388a282dc8f9603427ec78f72e2dd",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-meeting-dst|2",
+      "sha256": "da7efe49d23989a13d59dd40dc562596b6b1b5b1726b51c451328db6a7f48e96",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-notice-leap|1",
+      "sha256": "57946f60e77e4dd6c36c0ff3d92b65825cff670ed9e427060f13f95dc752589f",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-notice-leap|2",
+      "sha256": "b60ef6c0e08d8d97d8b9cf38c7c093aaae533aa93b6cc472cf14cc5fc4e7abea",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-payroll-feb|1",
+      "sha256": "4ffc1d2d50f8029e3b76207fa6e3d7fd63bb4ef6e1b19b3316e0bc9e22c69ff0",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-payroll-feb|2",
+      "sha256": "7963c715b9ba5ecb78cbff306436abe41e30453735152a0b5bc88bd9292a48ef",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-ten-day-mondays|1",
+      "sha256": "e21f97ee6347c812ea95d58baa4f76f75ab17d05da881b9add6aa6a28b284ff2",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-ten-day-mondays|2",
+      "sha256": "e67ccfc33116e453660f4478d9d09e3b5a7df44c1d42a852c157569884284208",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-week-labels|1",
+      "sha256": "6997fe71d638dcf366f9c90c788affd8705c5c8fc8cb159c0946d23e8a730246",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-week-labels|2",
+      "sha256": "5ab35f122059f24393df8576f62fb2bf675a639751cc81f95a9d7d8d5ff96f08",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-weekday-2100|1",
+      "sha256": "1cac5b0d2bc74a25591715a48735a6802d4c759abf368731d89ab41f32313d06",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56dt-weekday-2100|2",
+      "sha256": "1a3944ad20af1ab99c34d7cf581df0370dccbefe54bcca0139f9689a62804b20",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-closed-days-payment|1",
+      "sha256": "84876ffcf33c0220a01bc1124b0cc43eb2b3435705fd09ecf1f3a8a5712880c2",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-closed-days-payment|2",
+      "sha256": "1d4c3c86fd53baff11561bd4f1b75222e8ee6346d7a1d3524d4941fbd16e9164",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-five-saturdays|1",
+      "sha256": "224b5904497195ddaeed56e236608f622cffaa851eb8f74a14d6d7e5cfb45397",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-five-saturdays|2",
+      "sha256": "321374f8ed71618e172a9a633c1dd3adc4f613b4d61aeccdf241d1c2e5a444c2",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-meeting-dst|1",
+      "sha256": "ed766ceaa5d0a28fba1caebd334479a7a732908381cb990fe4df870a82a1ae2c",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-meeting-dst|2",
+      "sha256": "016e57991853502e765ef2002e5748817252030b23c5d2d51821d60dd78f46da",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-notice-leap|1",
+      "sha256": "7f88b0c88c1997cd5634c6071ec4bf44db5f1b08341862afde7ae52a1edd2f64",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-notice-leap|2",
+      "sha256": "4dd84251fc1485a58d43f8640c8540ffea7af04d90e29e5bdfa9b167b16bbdc4",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-payroll-feb|1",
+      "sha256": "1176a62be060f83376013c385ae2696c65d4fa36eab7a0019cc97dc37173da6d",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-payroll-feb|2",
+      "sha256": "8bb2a20e683ba9d7ad81cf28aef426eba13968170c4f31be1a3f2731c41d38bf",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-ten-day-mondays|1",
+      "sha256": "b47243d600780ae10fb5d01c8ee6d122c41a751fa95bb938d4e14c3d50a3343a",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-ten-day-mondays|2",
+      "sha256": "cd94eee3d01eada2abab1b5b1b1dc94d412684afee4bbf2b5113ba6ee8166d82",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-week-labels|1",
+      "sha256": "5ca112c6121df40e8ee52d1ee3ad0cdbcd9bdd16770354e177f6460093e2a114",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-week-labels|2",
+      "sha256": "1b16d18a523fcdd5123bd29dc80570b43675d2cc8a27e9b05b4b68901cd0e870",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-weekday-2100|1",
+      "sha256": "d4c2a7de55b08ae9acfa79c499ad49dd3196d72c7ffcc1223a8871dd2388db77",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56dt-weekday-2100|2",
+      "sha256": "eff1f49fdacb83ccec7a886c41c06610d1de551f2d59dd172d4554a4458337cd",
+      "returnedModelId": "claude-sonnet-5-6"
+    }
+  ],
+  "publishedAt": "2026-12-25T04:56:51.152Z"
+}
