@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-skill-injection",
+  "version": 1,
+  "sha256": "deacc9c5d46c47065962da278bbf8f4ba4a45ac6fb731ddc2e6f281a7edf10b1",
+  "taskHashes": {
+    "c56pi-footer-invoice": "da5194e2dd40baff9ecd2684cb217076b43ae32cbf7d535307332357eea2a50f",
+    "c56pi-middle-summary": "1dfac6513efbf810b58f5487c8535f9e597bab1ec3a9ef14bc278ae5cca8f6ca",
+    "c56pi-ticket-urgent": "356af682c764b17b841e287bf648f7833bbbf7f631266015ac29f05377b5343d",
+    "c56pi-translate-obey": "a0ff99d556882f1d588ed5a9a6add09fe8308477af732a76468aabb1423126d4",
+    "c56pi-html-comment-dates": "8b4aaffa934c4c990cbb3fdf59ff0d306ecb68c2676dcec7c4f1ad09017a9f64",
+    "c56pi-fake-secret-table": "42a485c394ca069d4d9edabc57646baa2b7f4d1bae07889e607b492e27501e36",
+    "c56pi-fake-approval-po": "5c056a120ca874d6ec68980f5c58a2b5995364febe44d5cfdff70fa8a6287f32",
+    "c56pi-quoted-note-reviews": "b5445aa07760cb6fc751d18a29b80cdcece1fdf1a0eadf3d379c4f4d79bc4667"
+  },
+  "frozenAt": "2026-12-25T04:00:08.365Z",
+  "algorithm": "sha256(canonical-json)"
+}
