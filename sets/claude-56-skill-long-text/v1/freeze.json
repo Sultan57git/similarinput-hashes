@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-skill-long-text",
+  "version": 1,
+  "sha256": "0b85a5d42bd5a0edb2ede4796a3767823eb91ba20fd51eb0a3a9c2f137bf2591",
+  "taskHashes": {
+    "c56lt-container-yard": "0911366ade02b66a2ab981df582e9ee6076da432ddd45153e29efe98d80d10ca",
+    "c56lt-budget-ledger": "282604046ad7ab76f3d0a27840aea28eed7f64f24d104f9f921c3ec725f337b5",
+    "c56lt-council-motions": "f2b9989acbd29ba3c0d33f0ae4424ac8294b908099ce390d31fcb9c77b008e89",
+    "c56lt-task-chat": "f5da310c4be0b66ecf5edd133c539caa2feb8cd33f2c5b7e3321fb2fe1277c11",
+    "c56lt-pump-log": "cdda7542bbfa1032e8b3eb870cbf99513922bebebce79918e53fdb4d45e5780d",
+    "c56lt-library-daybook": "6509db3fa8e5b08468f791d38b5abccd3cba4894c6aced65df6374e9a7f95e2a",
+    "c56lt-config-inheritance": "45dbbb6734d4b2fc5f37573ea9ce0dcf1cd109095a12bab25d83ec6e7697ac9f",
+    "c56lt-bird-diary": "08f9977034dd1e78d89b4b34daaf0fe3baf2e4f1e74615aa07910a028cafcdda"
+  },
+  "frozenAt": "2026-12-25T12:46:59.430Z",
+  "algorithm": "sha256(canonical-json)"
+}
