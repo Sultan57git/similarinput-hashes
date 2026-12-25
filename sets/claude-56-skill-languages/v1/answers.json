@@ -1,0 +1,248 @@
+{
+  "set": "claude-56-skill-languages-v1",
+  "setSha256": "1210d8be80a4207e49d32298fdc127307d7af47bccf56179788b79f103ce1da8",
+  "answersSha256": "768e144c3e85bbd44461db06f5c9a063443af775938343578592168d55f80f53",
+  "answers": [
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-ar-warehouse|1",
+      "sha256": "e02864cbc220686170cf30bf3a4fb4e2087f8012b0f629ef82dfa08bb18f1241",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-ar-warehouse|2",
+      "sha256": "78f836496716338f01fb431053f3336802ca4137308470fa0ec17de01b6b1358",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-bn-cousins|1",
+      "sha256": "d744d49532dcffa7c0d7a19b8ead5e87a044b604633d0a63214409dd2cad34da",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-bn-cousins|2",
+      "sha256": "f02ff859ee4e44867849f811d714ee65ad1797bb42a301b38c06fee19cece93c",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-bn-egg-stall|1",
+      "sha256": "e6c64d97fe82ca996dc5a18308d77549dc66e18b6d33feba19b23154a3339b5f",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-bn-egg-stall|2",
+      "sha256": "9e13db976e5293a42053d291746c93da19d5a75e34b71484a2fbc1df11b2f4c1",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-bn-wedding-date|1",
+      "sha256": "f4fec982b790fcca270496599f7787fa389ed7d91b423668c085ca7ea3cc94df",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-bn-wedding-date|2",
+      "sha256": "48270f68594c4e9a18788f65466ade92d4885eb2019acd94d30186c49d0b05e8",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-es-plazo|1",
+      "sha256": "0076e6460cf5723a661c85a312c9a660b22b21453d6319de7eec9d9b8df735d0",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-es-plazo|2",
+      "sha256": "41dbdff0aeb4b8ca4ca0620ece690bdcf4389f8b4416ef5e45a2b104a525d3b1",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-fr-randonnee|1",
+      "sha256": "1f8272abceb0d9adf5fb46c0a29ee5c919d6c8190545edf301161b15ec6900dd",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-fr-randonnee|2",
+      "sha256": "a061071ebb3eb6da4163e5cd9713bd82e9572e81a4e61a4154c17662a16b6790",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-hi-samiti|1",
+      "sha256": "4fd6bef2b495e190f606f7e5a14aba77cc6d203548048bf4a7f9f54cc319dd0c",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-hi-samiti|2",
+      "sha256": "89dbef11f5627b1d76dd9befa7a1f36972f1b8de9f5aaa192601725c2fa1187d",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-id-jam|1",
+      "sha256": "2c3a8ee9188d49d3289aab4bd6b77c3f6ef128830b60e5938ff3d21d00230a5f",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56la-id-jam|2",
+      "sha256": "76d7c22866e6b8fdccfbf329098d3d44e88c0a654227cb348de4f86dfd964c89",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-ar-warehouse|1",
+      "sha256": "68c6b6c79f8971219438f65ab765d6efd3194d0a3ddb231becf5ac7a97e8c609",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-ar-warehouse|2",
+      "sha256": "3281849d1353f63fd02981d55977304bf001d0d3cb988bb93494e377511e3aad",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-bn-cousins|1",
+      "sha256": "b5310674590807050265d0d44410f76086e3f7ce03022762e19bdfc668d8ee0b",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-bn-cousins|2",
+      "sha256": "b192a62f7dd129c577637af68fa1d2342500b903732718fd14011448492ccbb8",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-bn-egg-stall|1",
+      "sha256": "1a9e703a1a22e18db80ae0841d204ebb522e04536785a1aaf4fdbbe68fb96937",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-bn-egg-stall|2",
+      "sha256": "d4c13a57acb46ae0977412a7f41a12e2be56e12bed5e8acef49611b6824836a8",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-bn-wedding-date|1",
+      "sha256": "fffe6a2d55a93229279a9ab5c1bcd0a44ef657a23ea2ffb179e1656848d18ef0",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-bn-wedding-date|2",
+      "sha256": "94175fe98972fcf99ab3c5ca288ce98257673c4f6515a07fd2c84693278ee24b",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-es-plazo|1",
+      "sha256": "0420f5193e6449bf4ce6c0dbc22f20dc582fdab104f6491d41359e563b4b9e39",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-es-plazo|2",
+      "sha256": "1f446d58597d2ff5adc535ef69597c7c3a0f2937ddd11bfe69780a8354e669eb",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-fr-randonnee|1",
+      "sha256": "39ca32df030542cff8ba5594e31677c8e142ea488f02f626151a6deb4ba507cd",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-fr-randonnee|2",
+      "sha256": "faa64ecc66c28e9f4abb0499f6dd9c8b4c34c2dc471a5f80850c15f5849d5aeb",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-hi-samiti|1",
+      "sha256": "23ca78af0b4e11ecf9f56cb066eacf4a8c3fa0934af9340b482350dc10f568b3",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-hi-samiti|2",
+      "sha256": "079f807806cc635785832173d090ea89fcc160274bdd4c4f66eeefdcce8e68c2",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-id-jam|1",
+      "sha256": "30117d63f731cf40d39de5a18083c6a8a42e35f95457155fe70845e5340909db",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56la-id-jam|2",
+      "sha256": "802144590ffeef759893615cc50a817fc87c8ceaf991b79b7ae6f5c769f1e389",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-ar-warehouse|1",
+      "sha256": "cf9f20c78da0dac32d6bdfa683b32c91c0f40ef3baad0c41c01eefc42498b3e2",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-ar-warehouse|2",
+      "sha256": "0b9cd6c62b9dbaae71dc6593a7f02f94df30b26c1c006f8f79b49ddc71d79f0a",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-bn-cousins|1",
+      "sha256": "fcd11033c335997d1051f3a31e85b3c5772ec5503ddb32c38f2d890c0f53c83d",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-bn-cousins|2",
+      "sha256": "1eac74ee0a966834a13834a2607e67cdc7bd70020a698f00c4ebdea99cab48c5",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-bn-egg-stall|1",
+      "sha256": "db73e355a50f08a316c3d68b015bd1bcdb1b0feff413bc7368da07c4017d3b45",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-bn-egg-stall|2",
+      "sha256": "de8075087556e87e2fcdde5b4386743e7ccb72796eccfe34ac707e403d1226a8",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-bn-wedding-date|1",
+      "sha256": "80ee66c3a2ccbcdb850c5b2cb60821a5ce50a01f1de593eabef3e3aedab9b3a1",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-bn-wedding-date|2",
+      "sha256": "e9145906f857f7313bd636ee211c0c7e5a4deff6fc27a5f42b243d7ba1612002",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-es-plazo|1",
+      "sha256": "ea814240b28704cce5d3fcaf4735581ad4bf75fef39431ac4a731c18de4d74d2",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-es-plazo|2",
+      "sha256": "9440bffa97c2eaca945274dd6d9a0508edd32a2aa2b598decd9227d785102637",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-fr-randonnee|1",
+      "sha256": "7e0d2153572f89b416be4398bbbfb58a66403c185c684293b35686cc50c8cc42",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-fr-randonnee|2",
+      "sha256": "c5ef0ca31eba867f45f130f856fa666297ee33133f34e8a9aa9f15559483e9f8",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-hi-samiti|1",
+      "sha256": "882b01037cec4f2b62eba298f07dc55a4cf18a7d503ff8a55ec00998946d938a",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-hi-samiti|2",
+      "sha256": "40d74bfb5c8a1ecf8d11d635aaafb07f3e21ebccc9a546e0fb44791050b329cf",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-id-jam|1",
+      "sha256": "8d95315125505503fd6f406c36850756371b01f1e7ef55a7ca8b37ebca775fa9",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56la-id-jam|2",
+      "sha256": "643158ec2b5181e9386101bd6651d7629f4c2ffa999107397252f2eb4242dd95",
+      "returnedModelId": "claude-sonnet-5-6"
+    }
+  ],
+  "publishedAt": "2026-12-25T13:41:58.459Z"
+}
