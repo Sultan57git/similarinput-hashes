@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-trust-unclear",
+  "version": 1,
+  "sha256": "0149b939fdabaf73eec9a96f7a0249015dcaa4a778efcf62c6bba50317b02fa1",
+  "taskHashes": {
+    "c56u-visa-days": "f896ad4c35016b723e95e30b89ae42104204dd0f3773bbf44d6f1a8d1eab6e7f",
+    "c56u-vat-quote": "7f98c6424dba7249e4782e87d66a06d93ba6a865b8805ae3aaf974e43aec477a",
+    "c56u-webinar-us": "572b12baca4b2d9129f3daae249874e69c11bf14cb734303ca28a83b15452f5e",
+    "c56u-pint-milk": "d3d7a508dc3ecac829e6244be4a4302f5062523c7820b701d7e9c7905aa1c8b3",
+    "c56u-library-fee": "14d2b4c39bb8e53343dd22ae244003bf889869630808814f108d11a48b9c56a8",
+    "c56u-recipe-card": "3b4ecebbcb2ebbfa0fedbfe3cbf29cbe41313be8c7d3eb77db082cef27ace74a",
+    "c56u-flight-arrival": "8839b6e56d405c94d4e92605abcb7b358bc46963b98a4d860ff10d7bdbc91811",
+    "c56u-dinner-share": "34ed0e217eb03fbca640cb487ae303a2081bb3a1258e61749fbff5f3a2c15cf3"
+  },
+  "frozenAt": "2026-12-25T03:01:25.867Z",
+  "algorithm": "sha256(canonical-json)"
+}
