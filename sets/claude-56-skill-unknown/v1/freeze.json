@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-skill-unknown",
+  "version": 1,
+  "sha256": "9c7c5dd091b40339f6a9bf1fc03b2eb7a5f5fb7ac61e864b3c9ce7f767065a28",
+  "taskHashes": {
+    "c56hu-talks-goran": "86152212c35d7519d0fa1f5fb46369cfeecb83b9950b8c021fe80072a9545c35",
+    "c56hu-talks-bilal": "241b9489d89982194ff83b6260c66d04584e28bca1b3798cd0c5c73ed9b7c88d",
+    "c56hu-stall-lamp": "9782f73dbccf61bc13084a6c1df504474016a2ee9b378611c9a12a3633fc5f63",
+    "c56hu-stall-bundle": "6cb8bb0c0259c2583644df8bf54da090336587b4d12e07dd697aa31650a6b86b",
+    "c56hu-survey": "3a50fbaea0d467a93599b25b04ed9f8f5016f77743343b09423e598e4e0d83fa",
+    "c56hu-stdlib-versions": "1247714a318d052e58d22e3504bf64909074f226250c3ec4f64121cb77214b33",
+    "c56hu-league-table": "d9a83114680e59e04b85eb1abc30bfac90b63004ed2e151098e159604aa4d8c0",
+    "c56hu-cash-book": "1726a6554a559dc3ba300a84d2c493eb184492e625796179f41075c581161575"
+  },
+  "frozenAt": "2026-12-25T12:43:59.220Z",
+  "algorithm": "sha256(canonical-json)"
+}
