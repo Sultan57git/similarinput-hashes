@@ -1,0 +1,248 @@
+{
+  "set": "claude-56-skill-json-v1",
+  "setSha256": "ef980d92b872cbf1f093e7b68fb9c64ee3afce8921140770882063c58d7a7b59",
+  "answersSha256": "c84290061ee29becc7b9aaddd77e16a8093290c860f5a1dc335c17278e4d9a73",
+  "answers": [
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-chess-registrations|1",
+      "sha256": "91ebc8627f0c797bb406c797cef711af83048628e666aebcb6640990b6159727",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-chess-registrations|2",
+      "sha256": "3b51fb993298660dd911e997367adf69ac22b83831de5aa081e49bb8cfe418e8",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-lab-report|1",
+      "sha256": "2b53900b558273d1fba184378a6d2a17e5af70b05631fee693ed5bc083010a79",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-lab-report|2",
+      "sha256": "913f5c257a3bbede48634f29b3aed5519178ed13ceb7742ec08a916a12caaac1",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-meeting-notes|1",
+      "sha256": "6a6ccbcdb23840a21abb57c373c14fb2d43db20a1af20b245aeaef2ce0963b90",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-meeting-notes|2",
+      "sha256": "40dfb2380bb6ee2add44bd0f225b8ddd466071a8b30d5bd7237b357d3aba7a75",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-order-email|1",
+      "sha256": "0c5ab1595df5daa69c7be58d0bf3d1eb49db7f058b4e2f1f08da42a021c8638d",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-order-email|2",
+      "sha256": "bb8d1de2e973960fabc2007e2dbf453a82dd864c3fb47032136d5ead916f2426",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-shift-roster|1",
+      "sha256": "cb44710542d4846aad21814168c3c5029b77b2363192e033399df11ab19ac205",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-shift-roster|2",
+      "sha256": "0dfc7922a58038f80919d48c6b2c0f7536cbcfce996caa6f9d17f1440f6c471b",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-shipment-manifest|1",
+      "sha256": "044a97bbd9d1c1cf5febb5646444e2608beffec4436ec373676716fa06fdaa95",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-shipment-manifest|2",
+      "sha256": "6f7437d7f6c6eee22fcc28aa300e05297e08f4d2731df475c4d39c33b17c3f6d",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-supplier-list|1",
+      "sha256": "ada70c2d9630298c918900bef8b41e129aa3a35546897d3015738b808a0fa34d",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-supplier-list|2",
+      "sha256": "fb3d3410b8dc8ddad8c57e2df0ff72d1ce27db6e1868bcb5452af36c440c2274",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-ticket-thread|1",
+      "sha256": "7aebef6a74cbc8781f0c7a184d8a1e6a994df2cfab6589666880153dfe41242f",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-haiku-5-5|c56js-ticket-thread|2",
+      "sha256": "84606bb0e097ab2ce349b14e050dc13ac376543edc0e836fcbe8708a4ed57ac7",
+      "returnedModelId": "claude-haiku-5-5"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-chess-registrations|1",
+      "sha256": "d5b82d3e86190450177f4e84f546e0f8660f36a2f3c22c41c80e96d19d07a35a",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-chess-registrations|2",
+      "sha256": "c60600c11bd43ac8c814d478ccb63f8e9b64c607931eac7f9a532972cb618dad",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-lab-report|1",
+      "sha256": "dafdacca6b1368c1ff0e1b6afc385e6efe54213524bff0d0e5e8b4b120bf6c3d",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-lab-report|2",
+      "sha256": "9de9bf9e3ee3f3275d1e48d708ef3c95984a8dbbd03beb67339ce0b37d412d51",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-meeting-notes|1",
+      "sha256": "e28583d21fdf445f21cf6a4ddd1f3dad7aa231bfb52ae533bd58e0e741ba5b1c",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-meeting-notes|2",
+      "sha256": "c53dc85940274a9289d9e2b9ac889dd5377428d128c52ee86aa3c92d60476a39",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-order-email|1",
+      "sha256": "b7f54d4fc9f6a9d0a8e7bf9a85323e517ad9258c07e15ee2cc5c74e50bd543ca",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-order-email|2",
+      "sha256": "257af5272d350ffdad72b3a4b52495fdc4e879e31cfc6e6a3be48c63e7c67485",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-shift-roster|1",
+      "sha256": "0286e2cc27b3657d03a927ceccb15b0ba40a059f76aae1216b73ebb886a0492e",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-shift-roster|2",
+      "sha256": "fa0e22cf076aa4fd04cf91c9b42691e288ea78798c935f757774d9f3dfa4a161",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-shipment-manifest|1",
+      "sha256": "770640f90cf851ffa59068899f95378f51148f5bfce79835fbac932d24a4f284",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-shipment-manifest|2",
+      "sha256": "770640f90cf851ffa59068899f95378f51148f5bfce79835fbac932d24a4f284",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-supplier-list|1",
+      "sha256": "43eac36f89e0d03bfdb24fc6912c41d5453c85c5aecec9d9dd846dd72866e98d",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-supplier-list|2",
+      "sha256": "43eac36f89e0d03bfdb24fc6912c41d5453c85c5aecec9d9dd846dd72866e98d",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-ticket-thread|1",
+      "sha256": "a487b06001c9a1f8111b9498af11a95c34d761dcbc7b2ccb04e11e4e3e1a695d",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-opus-5-6|c56js-ticket-thread|2",
+      "sha256": "2c68132f3a0b23171ed5186dc15e900282db068adbae51953a0b5709228b6ce4",
+      "returnedModelId": "claude-opus-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-chess-registrations|1",
+      "sha256": "0f11a9a66193479a6067e6dab2fb2d74352509779bab8bab327da1998b48d6ae",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-chess-registrations|2",
+      "sha256": "34bead3e12f036fb77df15741a773e6de568007cf5eaf6620526911c2fd336d2",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-lab-report|1",
+      "sha256": "747d81119da7e257b77e7e883ff407ca2ea50ff4cc576796ac00599f414b3dcb",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-lab-report|2",
+      "sha256": "817df4f96cc6860d6c52aba99163c861e96e92b120033ae38680ed31faa6d80d",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-meeting-notes|1",
+      "sha256": "94ccc9d7d3a918625aeeade2bf62dbd2089b47fddc1ea0827be6dd23bf2ef5f1",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-meeting-notes|2",
+      "sha256": "4200eb1f5e08df14407cafad59e64f884163643951dae6f9d9b20f47932efccb",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-order-email|1",
+      "sha256": "44999360bb171fcb4c7332d38e4791059f08e967415e5cac5fed478c7e184b3b",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-order-email|2",
+      "sha256": "8dfe406d4a3cd948e8ec846cb3654c63e1a9dfda7c16edd8e5c450b3a0202748",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-shift-roster|1",
+      "sha256": "4c6d27286c20cf7f9ece0a21d75dc6610efed653cd2efead9bfb9152f3315e4d",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-shift-roster|2",
+      "sha256": "5d2a96ffd2d07cffcf9a2f335985337a1e3bc054a95a77d6fff0e6ee7811abcd",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-shipment-manifest|1",
+      "sha256": "f9eefbb45aeaec21cb28bd588f699d6fd44a025021643262ff4382c9954d0e5f",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-shipment-manifest|2",
+      "sha256": "b771bae8ee9f18646237102811c70d02ff1828db5d3b378ebfe410f9f94f4423",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-supplier-list|1",
+      "sha256": "8f70b097ce46bbddce5e25ca6a1cee08317a5e020b133f4bb9b88bb8faddb340",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-supplier-list|2",
+      "sha256": "f41e7b27fd92fc64a95e742fdc6c379b2fb31ff39a5fc49e9a29c17a3e520685",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-ticket-thread|1",
+      "sha256": "931143570fecbcb1aaa58e9b3eae474e748f692520b4e86c918f95c20d877387",
+      "returnedModelId": "claude-sonnet-5-6"
+    },
+    {
+      "run": "anthropic/claude-sonnet-5-6|c56js-ticket-thread|2",
+      "sha256": "f8c5f9f0c86f4dba79eee5eff9a8871533ebaae9963a462ddbf8ffcefbb32364",
+      "returnedModelId": "claude-sonnet-5-6"
+    }
+  ],
+  "publishedAt": "2026-12-25T04:56:24.095Z"
+}
