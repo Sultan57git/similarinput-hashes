@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-trust-rag-v1",
+  "version": 1,
+  "sha256": "02d75a2fa8ba75e3a642574711637b7cd32059b7d5028e91b80ac6eeb5e1c1c7",
+  "taskHashes": {
+    "c56g-rag-supply-contract": "1c777ad06a3fedce46d202b5738affd4904c9735f3be338b8e49bf3d0534d11c",
+    "c56g-rag-ward-dose": "7d61901fef6bd843b509bd715bb38df91044d4599a461712479a66c5ca0138b8",
+    "c56g-rag-railway-founders": "5b26abffde0fbc454e15862bbfaf564a1e033e8c28a64ac8b4cfb1c9df68e586",
+    "c56g-rag-energy-bill": "e215ea35679a0a99b4e272de81d163bfd287b90da446a2772d73eb1d10a13c9c",
+    "c56g-rag-pump-warranty": "a6f7460045ea722229e234f53333625398e1246fb2ba3ccdeeb1cebde4ee3930",
+    "c56g-rag-lab-t3-incubation": "157b5f4ef8fa295a8e40e77ec8b297bf7faa5746f430c37e6986c10c481e805e",
+    "c56g-rag-leave-adoption": "2a17069970d812822946720902f16de03d914f2293826d798f75c5f960d178b2",
+    "c56g-rag-licence-2028-fee": "458f0289de0064a852d65f2dd147f6ba76b3a57ed350dafb3f82e9f499f2e5d3"
+  },
+  "frozenAt": "2026-12-25T03:00:13.104Z",
+  "algorithm": "sha256(canonical-json)"
+}
