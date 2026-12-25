@@ -1,0 +1,17 @@
+{
+  "set": "claude-56-skill-json",
+  "version": 1,
+  "sha256": "ef980d92b872cbf1f093e7b68fb9c64ee3afce8921140770882063c58d7a7b59",
+  "taskHashes": {
+    "c56js-order-email": "f4c5828e46b3677424c794cf47a0cf4ed1087eec546a34d6d695199f9060f53a",
+    "c56js-shift-roster": "06e076f98d465ec6e49034b3074dccb983b0b23e66ed644b0cc4fe0d70f5db5e",
+    "c56js-lab-report": "6a28be66eebf117f344bf998d1a0e41e40639b039426dac99d6dfebc00a80da2",
+    "c56js-supplier-list": "b7c73f59bcb3601071930911d387343d13f26ac754087dca3ed6004c2071360a",
+    "c56js-ticket-thread": "46812bf06a193422f3d0d865feaf6529323a4233904063b88ad5cd57b944058b",
+    "c56js-meeting-notes": "27736865437791328c0268317b01a83d0ffaad24515433b92d687f036fe7cd06",
+    "c56js-shipment-manifest": "e2badf6adb0f826087bd550996c1add3b6c5349ecf24485c0cfc6593abb74081",
+    "c56js-chess-registrations": "8fdbfb34c58b30d3fd7e0e62ce41690cf74530ee60adae5434f2396c0f36991b"
+  },
+  "frozenAt": "2026-12-25T03:58:59.848Z",
+  "algorithm": "sha256(canonical-json)"
+}
